@@ -1,4 +1,5 @@
 ---
+
 title: MinIO 安装运行
 published: 2024-03-11
 description: "对象存储 MinIO 简单安装配置与运行"
@@ -9,6 +10,7 @@ draft: false
 ---
 
 #### 使用Docker 运行单点模式
+
 ```bash
 docker run -p 9000:9000 -di \
   --name minio \
@@ -17,17 +19,19 @@ docker run -p 9000:9000 -di \
   -e "MINIO_SECRET_KEY=bzXKoRrrqbpQ+1ezmJkBKxusVc5JZc02cBNm5vEd" \
   minio/minio server /data
 ```
-| Parameter        | Description                              |
-|------------------|------------------------------------------|
-| -p               | 端口映射，将外部端口映射到容器内部端口                      |
-| --name           | 自定义容器名称                                  |
-| -di              | 后台运行的方式运行                                |
-| --restart=always | 一旦docker重启或者开启时，也自动启动镜像                  |
+| Parameter        | Description                                             |
+| ---------------- | ------------------------------------------------------- |
+| -p               | 端口映射，将外部端口映射到容器内部端口                  |
+| --name           | 自定义容器名称                                          |
+| -di              | 后台运行的方式运行                                      |
+| --restart=always | 一旦docker重启或者开启时，也自动启动镜像                |
 | -e               | 设置系统变量，在这里是设置Minio的ACCESS_KEY和SECRET_KEY |
-| -v               | 挂载文件，将系统文件映射到容器内部对应的文件夹                  |
+| -v               | 挂载文件，将系统文件映射到容器内部对应的文件夹          |
 
 #### 以普通用户身份运行MinIO Docker
+
 Docker提供了标准化的机制，可以以非root用户身份运行docker容器。
+
 ```bash
 mkdir -p ${HOME}/data
 docker run -p 9000:9000 \
@@ -39,6 +43,7 @@ docker run -p 9000:9000 \
   minio/minio server /data
 ```
 **使用二进制文件运行**
+
 ```bash
 wget https://dl.min.io/server/minio/release/linux-amd64/minio
 chmod +x minio
