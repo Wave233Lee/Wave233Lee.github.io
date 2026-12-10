@@ -1,0 +1,135 @@
+---
+/**
+ * B 站关注 · 观看时长看板 —— 站内原生页面
+ * 原独立站（纯静态 + 自建中转）的 DOM 结构与逻辑整体迁入，
+ * 样式改用博客主题变量（public/bili/styles.css）。
+ */
+---
+
+<div class="bili-root" id="bili-root">
+	<div class="wrap">
+
+		<header>
+			<h1>B 站关注 · <span class="tag">观看时长看板</span></h1>
+			<div class="headrow">
+				<div class="sub" id="status">等待导入 Cookie…</div>
+				<span class="fmeta" id="fetchTime" style="display:none"></span>
+				<button class="btn sm" id="btnRefresh" style="display:none">刷新数据</button>
+				<button class="btn sm" id="btnRelogin" style="display:none">重新登录</button>
+				<span class="userchip" id="userchip" style="display:none">
+					<img id="userface" alt="" />
+					<span id="username"></span>
+				</span>
+			</div>
+			<div class="prog" id="prog"><div class="fill" id="progFill"></div></div>
+			<div class="ptext" id="ptext"></div>
+			<div class="msg" id="msg"></div>
+		</header>
+
+		<div class="gate" id="gate">
+			<h3>登录 B 站账号</h3>
+			<div class="hint">
+				<b>推荐：点「扫码登录」</b>，用 B 站 App 扫一下二维码，手机端确认后自动取到凭据并开始分析（新的到期时间会显示在状态栏）。<br/>
+				凭据只存在于<b>你自己的浏览器</b>与本站的<b>同源中转</b>之间，不会发往任何第三方服务器，也不会写入 URL。<br/>
+				也可以手抄：登录 bilibili.com → 开发者工具 → Application → Cookies → 复制整条 cookie 串（只要含 <code>SESSDATA=...</code> 即可）。<br/>
+				浏览器直连 B 站接口会被 WAF 拦截（第三方 Origin 一律 403），因此本站用自己的同源中转代为请求 —— <b>你不需要配置任何端点</b>。
+			</div>
+			<div class="frow">
+				<div class="fcol">
+					<label for="ck">Cookie（扫码登录可跳过）</label>
+					<textarea id="ck" placeholder="SESSDATA=...; bili_jct=...; DedeUserID=...; buvid3=..." spellcheck="false"></textarea>
+				</div>
+			</div>
+			<div class="fbtns">
+				<button class="btn pri" id="btnGo">开始分析</button>
+				<button class="btn" id="btnQr">扫码登录</button>
+				<button class="btn" id="btnDemo">看示例数据</button>
+				<button class="btn sm" id="btnForget" title="清除本机保存的 Cookie 与数据缓存">清除本机缓存</button>
+			</div>
+			<div class="qrwrap" id="qrwrap">
+				<div class="qrcode" id="qrcode"></div>
+				<div class="qrtxt" id="qrtxt">正在申请二维码…</div>
+			</div>
+		</div>
+
+		<div class="cards" id="cards"></div>
+
+		<h2>观看时长分布<span class="hint">点击色块可快速筛选</span></h2>
+		<div class="panel buckets" id="stats"></div>
+
+		<h2>关注列表</h2>
+
+		<div class="toolbar">
+			<div class="search grow" id="searchWrap">
+				<span class="ico">⌕</span>
+				<input id="q" type="search" placeholder="搜索 UP 主名 / UID / 勋章名 / 签名　按 / 聚焦" autocomplete="off" />
+				<span class="clr" id="clr" title="清空">✕</span>
+			</div>
+			<select id="tier" title="观看时长区间">
+				<option value="all">全部时长</option>
+				<option value="g30">30 天以上</option>
+				<option value="g7">7 - 30 天</option>
+				<option value="g1">1 - 7 天</option>
+				<option value="lt1">1 天以内</option>
+				<option value="none">无观看记录</option>
+			</select>
+			<select id="medal" title="勋章">
+				<option value="all">全部勋章</option>
+				<option value="has">有勋章</option>
+				<option value="none">无勋章</option>
+				<option value="lv20">勋章 Lv20+</option>
+			</select>
+			<select id="live" title="直播状态">
+				<option value="all">全部状态</option>
+				<option value="on">正在直播</option>
+				<option value="off">未开播</option>
+			</select>
+			<select id="sort" title="排序字段">
+				<option value="wt">按观看时长</option>
+				<option value="mt">按关注时间</option>
+				<option value="gift">按送礼值</option>
+				<option value="mlv">按勋章等级</option>
+				<option value="uname">按 UP 主名</option>
+			</select>
+			<button class="btn sm" id="dir" title="切换升降序">↓ 降序</button>
+			<button class="btn sm" id="reset">重置</button>
+			<span class="count" id="count"></span>
+		</div>
+
+		<div class="chips" id="chips"></div>
+
+		<div class="panel">
+			<table id="list">
+				<thead><tr>
+					<th>#</th>
+					<th class="sortable" data-sort="uname">UP 主<span class="arw">▼</span></th>
+					<th>时长占比</th>
+					<th class="sortable" data-sort="wt">观看时长<span class="arw">▼</span></th>
+					<th>小时</th>
+					<th class="sortable" data-sort="gift">送礼值<span class="arw">▼</span></th>
+					<th class="sortable" data-sort="mt">关注于<span class="arw">▼</span></th>
+					<th>认证</th>
+				</tr></thead>
+				<tbody id="tbody"></tbody>
+			</table>
+			<div class="empty" id="empty">没有符合条件的记录，换个筛选条件试试</div>
+		</div>
+
+		<div class="note">
+			说明：<code>watch_time</code> 是 B 站服务端累计的观看时长（秒），对应「在该 UP 主处累计看了多久」，与客户端本地观看记录不同步；为 0 表示服务端未记录到观看时长。<br/>
+			勋章颜色取自 API 的 <code>up_medal.color</code>，与直播间显示一致；绿点表示采集时该主播正在直播。<br/>
+			「送礼值」为 API 返回的 <code>send_bar</code>，是该主播处的送礼贡献累计值（非礼物件数）。<br/>
+			搜索范围覆盖 UP 主名、UID、勋章名、签名与认证信息；按 <kbd>/</kbd> 聚焦搜索框，<kbd>Esc</kbd> 清空。<br/>
+			时长占比条以当前筛选结果中的最长记录为基准重新计算。
+		</div>
+
+		<div class="foot">
+			纯静态页面，数据全部由浏览器端实时解析，不上传任何服务器。<br/>
+			接口来源：<code>api.bilibili.com/x/relation/followings</code> + <code>api.live.bilibili.com/.../guard/GuardActive</code>，由本站自建中转 <code>relay.wavelee.top</code> 代为请求（浏览器直连 B 站会被 WAF 拦截）。<br/>
+			凭据与缓存只保存在你自己的浏览器里（localStorage），换设备请重新扫码登录。
+		</div>
+	</div>
+</div>
+
+<script is:inline src="/bili/qrcode.js"></script>
+<script is:inline src="/bili/app.js"></script>

@@ -1,0 +1,277 @@
+---
+/**
+ * 游戏历程簿（GameLog）—— 站内原生页面
+ * 原独立站（纯静态）的 DOM 结构与逻辑整体迁入，
+ * 样式改用博客主题变量（public/gamelog/styles.css）。
+ */
+---
+
+<div class="gamelog-root" id="gamelog-root">
+
+	<header class="hero">
+		<div class="hero-main">
+			<p class="eyebrow">我的游戏档案</p>
+			<h1 id="heroTitle">开始记录你的游戏历程</h1>
+			<p class="hero-sub" id="heroSub">接入 Steam 库，或手动添加你正在玩的单机游戏，登记进度、评分与备忘。</p>
+			<div class="hero-actions">
+				<button class="btn btn-primary" data-view="steam">接入 Steam 数据</button>
+				<button class="btn btn-ghost" id="btnAddGame">手动添加游戏</button>
+				<button class="btn btn-ghost" id="btnImport">导入数据</button>
+				<button class="btn btn-ghost" id="btnExport">导出备份</button>
+			</div>
+		</div>
+		<div class="hero-focus" id="heroFocus" hidden></div>
+	</header>
+
+	<nav class="tabs" id="tabs" role="tablist" aria-label="游戏库导航">
+		<button class="tab is-active" role="tab" data-view="library" aria-selected="true">游戏库</button>
+		<button class="tab" role="tab" data-view="timeline" aria-selected="false">时间线</button>
+		<button class="tab" role="tab" data-view="stats" aria-selected="false">统计</button>
+		<button class="tab" role="tab" data-view="steam" aria-selected="false">Steam 接入</button>
+	</nav>
+
+	<div class="layout">
+
+		<!-- ============ 游戏库 ============ -->
+		<section class="view is-active" id="view-library" role="tabpanel" aria-label="游戏库">
+
+			<div class="stat-strip" id="statStrip"></div>
+
+			<div class="toolbar">
+				<div class="search-box">
+					<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+						<circle cx="11" cy="11" r="7" /><path d="m20 20-3.2-3.2" />
+					</svg>
+					<input type="search" id="searchInput" placeholder="搜索游戏名、标签或备忘…" autocomplete="off" aria-label="搜索" />
+				</div>
+				<div class="chips" id="statusChips" role="group" aria-label="按状态筛选"></div>
+				<div class="toolbar-right">
+					<label class="select-wrap">
+						<span class="sr-only">排序方式</span>
+						<select id="sortSelect" aria-label="排序方式">
+							<option value="recent">最近游玩</option>
+							<option value="playtime">游玩时长</option>
+							<option value="added">最近添加</option>
+							<option value="name">名称</option>
+							<option value="progress">进度</option>
+							<option value="rating">评分</option>
+						</select>
+					</label>
+					<div class="seg" role="group" aria-label="视图切换">
+						<button class="seg-btn is-active" data-layout="grid" aria-label="网格视图">
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/></svg>
+						</button>
+						<button class="seg-btn" data-layout="list" aria-label="列表视图">
+							<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="3" y="4.5" width="18" height="3.2" rx="1.4"/><rect x="3" y="10.4" width="18" height="3.2" rx="1.4"/><rect x="3" y="16.3" width="18" height="3.2" rx="1.4"/></svg>
+						</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="result-bar" id="resultBar" hidden></div>
+
+			<div class="game-grid" id="gameGrid"></div>
+
+			<div class="empty" id="emptyState" hidden>
+				<div class="empty-art" aria-hidden="true">
+					<svg viewBox="0 0 120 90" width="120" height="90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<rect x="14" y="20" width="92" height="52" rx="12" />
+						<path d="M42 46h12M48 40v12M74 46h.01M84 41h.01" />
+						<path d="M28 12v8M92 12v8" />
+					</svg>
+				</div>
+				<h3>这里还空着</h3>
+				<p>从「Steam 接入」导入你的游戏库，或手动添加一个游戏开始记录。</p>
+				<div class="hero-actions">
+					<button class="btn btn-primary" data-view="steam">接入 Steam 数据</button>
+					<button class="btn btn-ghost" id="btnAddGame2">手动添加游戏</button>
+				</div>
+			</div>
+
+			<div class="more-wrap" id="moreWrap" hidden>
+				<button class="btn btn-ghost" id="btnMore">加载更多</button>
+			</div>
+		</section>
+
+		<!-- ============ 时间线 ============ -->
+		<section class="view" id="view-timeline" role="tabpanel" aria-label="时间线">
+			<div class="section-head">
+				<div>
+					<h2>游玩日志</h2>
+					<p class="muted">按时间倒序记录每一次推进、想法与回顾。</p>
+				</div>
+			</div>
+
+			<form class="log-form" id="logForm">
+				<div class="log-form-row">
+					<label class="field grow">
+						<span>关联游戏</span>
+						<select id="logGame"><option value="">— 不关联 —</option></select>
+					</label>
+					<label class="field">
+						<span>日期</span>
+						<input type="date" id="logDate" />
+					</label>
+				</div>
+				<label class="field">
+					<span>记录</span>
+					<textarea id="logText" rows="3" placeholder="例如：刚过了第三章的 BOSS，回头补了两小时装备。"></textarea>
+				</label>
+				<div class="log-form-actions">
+					<button type="submit" class="btn btn-primary">添加记录</button>
+				</div>
+			</form>
+
+			<ol class="timeline" id="timeline"></ol>
+			<div class="empty small" id="timelineEmpty" hidden>
+				<h3>还没有日志</h3>
+				<p>在上面写第一条游玩记录吧。</p>
+			</div>
+		</section>
+
+		<!-- ============ 统计 ============ -->
+		<section class="view" id="view-stats" role="tabpanel" aria-label="统计">
+			<div class="section-head">
+				<div>
+					<h2>统计概览</h2>
+					<p class="muted">基于你登记的进度与 Steam 游玩时长自动计算。</p>
+				</div>
+			</div>
+			<div class="stat-strip" id="statStripStats"></div>
+			<div class="chart-grid" id="chartGrid"></div>
+		</section>
+
+		<!-- ============ Steam 接入 ============ -->
+		<section class="view" id="view-steam" role="tabpanel" aria-label="Steam 接入">
+			<div class="section-head">
+				<div>
+					<h2>接入 Steam 数据</h2>
+					<p class="muted">站内已内置一份游戏库快照（首次打开会自动载入）；想更新时用下面任一方式刷新。API Key 只保存在你自己的浏览器或本机脚本里，不会写入站点文件。</p>
+				</div>
+			</div>
+
+			<div class="panel-grid">
+				<!-- 方式 A -->
+				<article class="panel" id="panelBrowser">
+					<header class="panel-head">
+						<span class="panel-tag">方式 A</span>
+						<h3>浏览器直连</h3>
+					</header>
+					<p class="panel-desc">在本页填入 SteamID64 与 API Key，直接拉取你的游戏库。Steam 接口对第三方域名不做跨域放行，若被浏览器拦截请改用方式 B。</p>
+					<div class="field">
+						<span>SteamID64</span>
+						<input type="text" id="inSteamId" inputmode="numeric" placeholder="76561198000000000" autocomplete="off" />
+						<small class="hint">在 Steam 个人资料页网址 <code>steamcommunity.com/profiles/7656…</code> 中可见；也可用自定义网址配合下方脚本解析。</small>
+					</div>
+					<div class="field">
+						<span>Steam Web API Key</span>
+						<input type="password" id="inApiKey" placeholder="仅保存在本机浏览器" autocomplete="off" />
+						<small class="hint">在 <a href="https://steamcommunity.com/dev/apikey" target="_blank" rel="noopener">steamcommunity.com/dev/apikey</a> 申请，只保存在本机，不会上传到服务器。</small>
+					</div>
+					<label class="check">
+						<input type="checkbox" id="inRemember" />
+						<span>记住 Key（保存在浏览器本地）</span>
+					</label>
+					<div class="panel-actions">
+						<button class="btn btn-primary" id="btnConnectSteam">测试连接并导入</button>
+						<button class="btn btn-ghost" id="btnProbeCors">检测跨域可用性</button>
+					</div>
+					<p class="panel-status" id="browserStatus"></p>
+				</article>
+
+				<!-- 方式 B -->
+				<article class="panel">
+					<header class="panel-head">
+						<span class="panel-tag">方式 B · 推荐</span>
+						<h3>本地脚本拉取</h3>
+					</header>
+					<p class="panel-desc">在你的电脑上运行仓库里的 <code>scripts/fetch-steam.mjs</code>，生成 <code>steam-library.json</code>，再回到本页导入。Key 不离开本机，也不受跨域限制。</p>
+					<pre class="code-block"><code><span class="c-muted"># PowerShell（仓库根目录执行）</span>
+$env:STEAM_API_KEY = <span class="c-str">"你的 API Key"</span>
+node scripts/fetch-steam.mjs --steamid 76561198000000000 --meta
+node scripts/fetch-steam.mjs --steamid 76561198000000000 --out public/data/steam-library.json</code></pre>
+					<p class="hint">支持自定义网址：<code>--vanity 你的自定义地址</code>；拉取商店简介/年份/类型：追加 <code>--meta</code>。输出到 <code>public/data/steam-library.json</code> 后提交仓库，站内快照即随之更新。</p>
+					<div class="panel-actions">
+						<button class="btn btn-primary" id="btnImportJson">导入 steam-library.json</button>
+					</div>
+				</article>
+
+				<!-- 方式 C -->
+				<article class="panel">
+					<header class="panel-head">
+						<span class="panel-tag">方式 C</span>
+						<h3>手动录入 / 其它平台</h3>
+					</header>
+					<p class="panel-desc">主机独占、主机版、或未入库的单机游戏，都可以手动建立档案，登记进度、评分与备忘。</p>
+					<div class="panel-actions">
+						<button class="btn btn-primary" id="btnAddGame3">手动添加游戏</button>
+						<button class="btn btn-ghost" id="btnImportBackup">导入本应用备份</button>
+					</div>
+				</article>
+			</div>
+
+			<div class="panel wide" id="importLogPanel" hidden>
+				<header class="panel-head"><h3>最近一次导入</h3></header>
+				<div id="importLog"></div>
+			</div>
+		</section>
+
+	</div>
+
+	<footer class="site-foot">
+		<p>游戏历程簿 · 数据保存在你的浏览器本地 · <button class="linklike" id="btnExport2">导出备份</button> / <button class="linklike" id="btnReset">清空数据</button></p>
+	</footer>
+
+	<!-- ============ 游戏详情抽屉 ============ -->
+	<aside class="drawer" id="drawer" hidden aria-label="游戏详情" role="dialog" aria-modal="false">
+		<div class="drawer-scrim" data-close-drawer></div>
+		<div class="drawer-panel" id="drawerPanel"></div>
+	</aside>
+
+	<!-- ============ 手动添加对话框 ============ -->
+	<dialog class="dialog" id="addDialog">
+		<form method="dialog" class="dialog-inner" id="addForm">
+			<h3>手动添加游戏</h3>
+			<label class="field"><span>游戏名称 *</span><input type="text" id="addName" required placeholder="例如：空洞骑士" /></label>
+			<label class="field"><span>Steam AppID（可选）</span><input type="text" id="addAppId" inputmode="numeric" placeholder="留空则不关联 Steam" /></label>
+			<div class="dialog-row">
+				<label class="field"><span>状态</span>
+					<select id="addStatus">
+						<option value="backlog">想玩</option>
+						<option value="playing">在玩</option>
+						<option value="paused">搁置</option>
+						<option value="done">已通关</option>
+						<option value="dropped">弃坑</option>
+					</select>
+				</label>
+				<label class="field"><span>进度 %</span><input type="number" id="addProgress" min="0" max="100" value="0" /></label>
+			</div>
+			<label class="field"><span>备注</span><textarea id="addNote" rows="3" placeholder="想记点什么？"></textarea></label>
+			<div class="dialog-actions">
+				<button value="cancel" class="btn btn-ghost" type="submit" formnovalidate>取消</button>
+				<button value="ok" class="btn btn-primary" id="addSubmit" type="submit">添加</button>
+			</div>
+		</form>
+	</dialog>
+
+	<!-- ============ 导入对话框 ============ -->
+	<dialog class="dialog" id="importDialog">
+		<form method="dialog" class="dialog-inner">
+			<h3 id="importTitle">导入数据</h3>
+			<p class="muted" id="importDesc">选择要导入的 JSON 文件。</p>
+			<label class="filedrop" id="fileDrop">
+				<input type="file" id="fileInput" accept="application/json,.json" class="file-input-hidden" />
+				<strong>点击选择文件</strong>
+				<span>或把 .json 文件拖到这里</span>
+			</label>
+			<div class="dialog-actions">
+				<button value="cancel" class="btn btn-ghost">取消</button>
+			</div>
+		</form>
+	</dialog>
+
+	<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+</div>
+
+<script is:inline src="/gamelog/app.js"></script>

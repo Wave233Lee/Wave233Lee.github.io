@@ -1,0 +1,272 @@
+/* =========================================================
+ * 游戏历程簿 GameLog —— 站内版样式
+ * 由原独立站样式作用域化而来：所有规则限定在 .gamelog-root 内，
+ * 配色改用博客主题变量，跟随站点明暗主题切换。
+ * ========================================================= */
+
+.gamelog-root {
+	--bg: var(--page-bg);
+	--bg-2: var(--btn-regular-bg);
+	--surface: var(--card-bg);
+	--surface-2: var(--btn-regular-bg);
+	--surface-3: color-mix(in srgb, var(--btn-regular-bg) 78%, var(--card-bg));
+	--border: var(--line-color);
+	--border-soft: var(--line-divider);
+	--text: oklch(0.28 0.02 var(--hue));
+	--text-2: oklch(0.42 0.02 var(--hue));
+	--muted: oklch(0.55 0.02 var(--hue));
+	--accent: var(--primary);
+	--accent-strong: color-mix(in srgb, var(--primary) 78%, black);
+	--accent-soft: color-mix(in srgb, var(--primary) 13%, transparent);
+	--gold: oklch(0.72 0.14 85);
+	--ok: oklch(0.6 0.14 150);
+	--warn: oklch(0.72 0.14 75);
+	--danger: oklch(0.58 0.19 25);
+	--radius: 14px;
+	--radius-lg: 20px;
+	--shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+	--shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.08);
+	--maxw: 1360px;
+	--font: "Roboto", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+	--mono: "JetBrains Mono Variable", ui-monospace, Consolas, monospace;
+}
+
+.dark .gamelog-root {
+	--bg-2: oklch(0.2 0.015 var(--hue));
+	--surface-2: oklch(0.27 0.02 var(--hue));
+	--surface-3: oklch(0.31 0.02 var(--hue));
+	--border: oklch(0.34 0.02 var(--hue));
+	--border-soft: oklch(0.3 0.015 var(--hue));
+	--text: oklch(0.93 0.01 var(--hue));
+	--text-2: oklch(0.8 0.012 var(--hue));
+	--muted: oklch(0.66 0.015 var(--hue));
+	--accent-strong: color-mix(in srgb, var(--primary) 85%, white);
+	--accent-soft: color-mix(in srgb, var(--primary) 16%, transparent);
+	--gold: oklch(0.8 0.13 85);
+	--ok: oklch(0.75 0.15 150);
+	--warn: oklch(0.8 0.13 75);
+	--danger: oklch(0.7 0.16 25);
+	--shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+	--shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
+.gamelog-root *{ box-sizing: border-box; }/* hidden 属性优先于任何 display 声明，避免 .more-wrap/.panel 这类元素被误显示 */.gamelog-root [hidden]{ display: none !important; }.gamelog-root{
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}.gamelog-root .sr-only{
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}.gamelog-root .muted{ color: var(--muted); }.gamelog-root code{
+  font-family: var(--mono); font-size: .86em;
+  background: var(--surface-3); padding: .1em .38em; border-radius: 6px;
+  border: 1px solid var(--border-soft);
+}.gamelog-root .tabs{ display: flex; gap: 4px; margin-left: auto; background: var(--surface); padding: 4px; border-radius: 12px; border: 1px solid var(--border-soft); }.gamelog-root .tab{
+  appearance: none; border: 0; background: transparent; color: var(--text-2);
+  font: inherit; font-size: 13.5px; padding: 7px 15px; border-radius: 9px; cursor: pointer;
+  transition: background .16s, color .16s;
+}.gamelog-root .tab:hover{ color: var(--text); background: var(--surface-2); }.gamelog-root .tab.is-active{ background: var(--accent-soft); color: var(--accent); font-weight: 600; }/* ---------------- 按钮 ---------------- */.gamelog-root .btn{
+  appearance: none; font: inherit; font-size: 13.5px; cursor: pointer;
+  border-radius: 10px; padding: 8px 15px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text-2);
+  transition: transform .12s, background .16s, border-color .16s, color .16s, opacity .16s;
+  white-space: nowrap;
+}.gamelog-root .btn:hover{ color: var(--text); border-color: var(--accent); }.gamelog-root .btn:active{ transform: translateY(1px); }.gamelog-root .btn:disabled{ opacity: .5; cursor: not-allowed; }.gamelog-root .btn-primary{
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  border-color: transparent; color: #06121e; font-weight: 650;
+  box-shadow: 0 6px 18px rgba(74, 168, 224, .22);
+}.gamelog-root .btn-primary:hover{ color: #06121e; filter: brightness(1.06); }.gamelog-root .btn-ghost{ background: transparent; }.gamelog-root .btn-icon{ padding: 8px; display: grid; place-items: center; }.gamelog-root .btn-danger{ color: var(--danger); border-color: color-mix(in srgb, var(--danger) 40%, var(--border)); }.gamelog-root .btn-danger:hover{ background: color-mix(in srgb, var(--danger) 12%, transparent); color: var(--danger); }.gamelog-root .linklike{
+  background: none; border: 0; padding: 0; font: inherit; color: var(--accent);
+  cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}/* ---------------- 布局 ---------------- */.gamelog-root .layout{
+  position: relative; z-index: 1;
+  max-width: var(--maxw); margin: 0 auto; padding: 26px 20px 70px;
+}.gamelog-root .view{ display: none; animation: fade .22s ease; }.gamelog-root .view.is-active{ display: block; }@keyframes fade{ from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }.gamelog-root .section-head{ display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }.gamelog-root .section-head h2{ margin: 0 0 3px; font-size: 21px; letter-spacing: .2px; }.gamelog-root .section-head p{ margin: 0; font-size: 13.5px; }/* ---------------- Hero ---------------- */.gamelog-root .hero{
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 26px; align-items: center;
+  background: linear-gradient(135deg, var(--surface) 0%, var(--surface-2) 100%);
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: 26px 28px; margin-bottom: 20px; position: relative; overflow: hidden;
+}.gamelog-root .hero::after{
+  content: ""; position: absolute; right: -80px; top: -110px; width: 340px; height: 340px;
+  background: radial-gradient(circle, rgba(102, 192, 244, .16), transparent 65%); pointer-events: none;
+}.gamelog-root .eyebrow{ margin: 0 0 6px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); }.gamelog-root .hero h1{ margin: 0 0 8px; font-size: clamp(22px, 3vw, 31px); line-height: 1.25; letter-spacing: .3px; }.gamelog-root .hero-sub{ margin: 0 0 16px; color: var(--text-2); max-width: 60ch; font-size: 14px; }.gamelog-root .hero-actions{ display: flex; gap: 10px; flex-wrap: wrap; }.gamelog-root .hero-focus{ position: relative; z-index: 1; width: 320px; }.gamelog-root .focus-card{ display: flex; gap: 14px; background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }.gamelog-root .focus-cover{
+  position: relative; width: 74px; height: 100px; border-radius: 9px; overflow: hidden;
+  background: var(--surface-3); flex: none;
+}.gamelog-root .focus-cover img{
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; transition: opacity .25s ease; position: relative; z-index: 1;
+}.gamelog-root .focus-cover img.loaded{ opacity: 1; }.gamelog-root .focus-cover .ph{ position: absolute; inset: 0; background-size: cover; background-position: center; }.gamelog-root .focus-body{ min-width: 0; }.gamelog-root .focus-body h4{ margin: 2px 0 4px; font-size: 15px; }.gamelog-root .focus-label{ font-size: 11px; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; }/* ---------------- 统计条 ---------------- */.gamelog-root .stat-strip{
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 12px; margin-bottom: 20px;
+}.gamelog-root .stat{
+  background: var(--surface); border: 1px solid var(--border-soft);
+  border-radius: var(--radius); padding: 14px 16px;
+}.gamelog-root .stat .k{ font-size: 11.5px; color: var(--muted); letter-spacing: .6px; display: block; margin-bottom: 4px; }.gamelog-root .stat .v{ font-size: 24px; font-weight: 680; letter-spacing: -.4px; font-variant-numeric: tabular-nums; }.gamelog-root .stat .v small{ font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 2px; }.gamelog-root .stat .sub{ font-size: 11.5px; color: var(--muted); margin-top: 2px; }/* ---------------- 工具栏 ---------------- */.gamelog-root .toolbar{
+  display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+  background: var(--surface); border: 1px solid var(--border-soft);
+  border-radius: var(--radius); padding: 10px 12px; margin-bottom: 14px;
+}.gamelog-root .search-box{
+  display: flex; align-items: center; gap: 8px; flex: 1 1 240px; min-width: 200px;
+  background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 7px 11px;
+  color: var(--muted);
+}.gamelog-root .search-box input{
+  flex: 1; background: none; border: 0; outline: none; color: var(--text);
+  font: inherit; font-size: 13.5px; min-width: 0;
+}.gamelog-root .chips{ display: flex; gap: 6px; flex-wrap: wrap; }.gamelog-root .chip{
+  appearance: none; cursor: pointer; font: inherit; font-size: 12.5px;
+  border-radius: 999px; padding: 5px 12px; border: 1px solid var(--border);
+  background: var(--bg-2); color: var(--text-2); display: inline-flex; align-items: center; gap: 6px;
+  transition: background .15s, color .15s, border-color .15s;
+}.gamelog-root .chip:hover{ color: var(--text); border-color: var(--accent); }.gamelog-root .chip .dot{ width: 7px; height: 7px; border-radius: 50%; background: currentColor; }.gamelog-root .chip .n{ font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }.gamelog-root .chip.is-active{ background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }.gamelog-root .chip.is-active .n{ color: inherit; opacity: .8; }.gamelog-root .toolbar-right{ display: flex; gap: 10px; align-items: center; margin-left: auto; }.gamelog-root .select-wrap select{
+  appearance: none; font: inherit; font-size: 13px; color: var(--text-2);
+  background: var(--bg-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237e8ba4' stroke-width='3'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border: 1px solid var(--border); border-radius: 10px; padding: 7px 30px 7px 11px; cursor: pointer;
+}.gamelog-root .seg{ display: flex; background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 3px; gap: 2px; }.gamelog-root .seg-btn{
+  appearance: none; border: 0; background: transparent; color: var(--muted);
+  cursor: pointer; border-radius: 7px; padding: 5px 8px; display: grid; place-items: center;
+}.gamelog-root .seg-btn.is-active{ background: var(--surface-3); color: var(--accent); }.gamelog-root .result-bar{ font-size: 12.5px; color: var(--muted); margin: -6px 0 14px 4px; }/* ---------------- 游戏卡片 ---------------- */.gamelog-root .game-grid{
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(212px, 1fr)); gap: 16px;
+}.gamelog-root .game-grid.list-layout{ grid-template-columns: 1fr; gap: 10px; }.gamelog-root .card{
+  background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius);
+  overflow: hidden; cursor: pointer; display: flex; flex-direction: column;
+  transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease;
+}.gamelog-root .card:hover{ transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); box-shadow: var(--shadow-sm); }.gamelog-root .card:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }.gamelog-root .card-cover{ position: relative; aspect-ratio: 3 / 4; background: var(--surface-3); overflow: hidden; }.gamelog-root .card-cover img{
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; transition: opacity .25s ease; position: relative; z-index: 1;
+}.gamelog-root .card-cover img.loaded{ opacity: 1; }.gamelog-root .card-cover .ph{ position: absolute; inset: 0; background-size: cover; background-position: center; }.gamelog-root .card-cover .ph{ position: absolute; inset: 0; background-size: cover; background-position: center; }.gamelog-root .badge{
+  position: absolute; top: 8px; left: 8px; font-size: 11px; font-weight: 600;
+  padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(6px);
+  background: rgba(8, 12, 20, .72); color: #fff; border: 1px solid rgba(255, 255, 255, .14);
+}.gamelog-root .badge.st-playing{ color: #9fd8ff; }.gamelog-root .badge.st-done{ color: #8ef0b9; }.gamelog-root .badge.st-paused{ color: #ffd591; }.gamelog-root .badge.st-dropped{ color: #ffa48c; }.gamelog-root .badge.st-backlog{ color: #c3cde0; }.gamelog-root .cover-play{
+  position: absolute; right: 8px; bottom: 8px; font-size: 11px; font-variant-numeric: tabular-nums;
+  background: rgba(8, 12, 20, .74); padding: 3px 8px; border-radius: 8px; color: #dbe6f8;
+}.gamelog-root .cover-progress{
+  position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255, 255, 255, .14);
+}.gamelog-root .cover-progress > i{ display: block; height: 100%; background: linear-gradient(90deg, var(--accent), #a78bfa); }.gamelog-root .card-body{ padding: 11px 12px 13px; display: flex; flex-direction: column; gap: 7px; flex: 1; }.gamelog-root .card-title{
+  margin: 0; font-size: 14.5px; font-weight: 620; line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}.gamelog-root .card-meta{ font-size: 11.5px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }.gamelog-root .card-meta span{ display: inline-flex; align-items: center; gap: 4px; }.gamelog-root .card-note{
+  font-size: 12px; color: var(--text-2); line-height: 1.5; margin: 0;
+  display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}.gamelog-root .bar-row{ display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); }.gamelog-root .bar{ flex: 1; height: 5px; background: var(--surface-3); border-radius: 99px; overflow: hidden; }.gamelog-root .bar > i{ display: block; height: 100%; border-radius: 99px; background: var(--accent); }.gamelog-root .bar.st-done > i{ background: var(--ok); }.gamelog-root .bar.st-paused > i{ background: var(--warn); }.gamelog-root .bar.st-dropped > i{ background: var(--danger); }.gamelog-root .bar.st-backlog > i{ background: var(--muted); }.gamelog-root .stars{ font-size: 12px; color: var(--gold); letter-spacing: 1px; }.gamelog-root .stars .off{ color: var(--surface-3); }.gamelog-root .tags{ display: flex; gap: 5px; flex-wrap: wrap; margin-top: auto; }.gamelog-root .tag{
+  font-size: 10.5px; padding: 2px 7px; border-radius: 6px;
+  background: var(--surface-3); color: var(--text-2); border: 1px solid var(--border-soft);
+}/* 列表布局 */.gamelog-root .game-grid.list-layout .card{ flex-direction: row; align-items: stretch; }.gamelog-root .game-grid.list-layout .card-cover{ width: 78px; flex: none; aspect-ratio: auto; }.gamelog-root .game-grid.list-layout .card-body{ padding: 10px 14px; }.gamelog-root .game-grid.list-layout .card-title{ -webkit-line-clamp: 1; line-clamp: 1; }.gamelog-root .game-grid.list-layout .card-note{ -webkit-line-clamp: 1; line-clamp: 1; }/* ---------------- 空状态 ---------------- */.gamelog-root .empty{
+  text-align: center; padding: 54px 20px; color: var(--muted);
+  border: 1px dashed var(--border); border-radius: var(--radius-lg); background: var(--surface);
+}.gamelog-root .empty.small{ padding: 34px 20px; }.gamelog-root .empty-art{ color: var(--border); margin-bottom: 10px; }.gamelog-root .empty h3{ margin: 0 0 6px; color: var(--text-2); font-size: 16px; }.gamelog-root .empty p{ margin: 0 0 16px; font-size: 13.5px; }.gamelog-root .more-wrap{ display: flex; justify-content: center; margin-top: 22px; }/* ---------------- 时间线 ---------------- */.gamelog-root .log-form{
+  background: var(--surface); border: 1px solid var(--border-soft);
+  border-radius: var(--radius); padding: 16px; margin-bottom: 22px;
+}.gamelog-root .log-form-row{ display: flex; gap: 12px; flex-wrap: wrap; }.gamelog-root .log-form-actions{ display: flex; justify-content: flex-end; margin-top: 10px; }.gamelog-root .timeline{ list-style: none; margin: 0; padding: 0 0 0 22px; position: relative; }.gamelog-root .timeline::before{
+  content: ""; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px;
+  background: linear-gradient(var(--accent), var(--border-soft)); border-radius: 2px; opacity: .55;
+}.gamelog-root .tl-item{ position: relative; margin-bottom: 14px; }.gamelog-root .tl-item::before{
+  content: ""; position: absolute; left: -21px; top: 16px; width: 10px; height: 10px;
+  border-radius: 50%; background: var(--bg); border: 2px solid var(--accent);
+}.gamelog-root .tl-card{
+  background: var(--surface); border: 1px solid var(--border-soft);
+  border-radius: var(--radius); padding: 12px 14px;
+}.gamelog-root .tl-head{ display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }.gamelog-root .tl-date{ font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }.gamelog-root .tl-game{ font-size: 13.5px; font-weight: 620; color: var(--accent); cursor: pointer; }.gamelog-root .tl-text{ margin: 0; font-size: 13.5px; color: var(--text-2); white-space: pre-wrap; word-break: break-word; }.gamelog-root .tl-del{ margin-left: auto; background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 12px; }.gamelog-root .tl-del:hover{ color: var(--danger); }/* ---------------- 表单 ---------------- */.gamelog-root .field{ display: block; margin-bottom: 12px; }.gamelog-root .field > span{ display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }.gamelog-root .field input[type="text"], .gamelog-root .field input[type="password"], .gamelog-root .field input[type="number"], .gamelog-root .field input[type="date"], .gamelog-root .field select, .gamelog-root .field textarea{
+  width: 100%; font: inherit; font-size: 13.5px; color: var(--text);
+  background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px;
+  padding: 9px 11px; outline: none; transition: border-color .15s, box-shadow .15s;
+}.gamelog-root .field textarea{ resize: vertical; min-height: 72px; line-height: 1.6; }.gamelog-root .field input:focus, .gamelog-root .field select:focus, .gamelog-root .field textarea:focus{
+  border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft);
+}.gamelog-root .field.grow{ flex: 1 1 240px; }.gamelog-root .hint{ display: block; font-size: 11.5px; color: var(--muted); margin-top: 5px; line-height: 1.55; }.gamelog-root .hint a{ color: var(--accent); }.gamelog-root .check{ display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); margin: 4px 0 12px; cursor: pointer; }.gamelog-root .check input{ accent-color: var(--accent); width: 15px; height: 15px; }/* ---------------- 面板 ---------------- */.gamelog-root .panel-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; align-items: start; }.gamelog-root .panel{
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: 20px; display: flex; flex-direction: column; gap: 4px;
+}.gamelog-root .panel.wide{ margin-top: 16px; }.gamelog-root .panel-head{ display: flex; align-items: center; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }.gamelog-root .panel-head h3{ margin: 0; font-size: 16px; }.gamelog-root .panel-tag{
+  font-size: 11px; padding: 2px 8px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}.gamelog-root .panel-desc{ margin: 0 0 14px; font-size: 13px; color: var(--text-2); }.gamelog-root .panel-actions{ display: flex; gap: 9px; flex-wrap: wrap; margin-top: 6px; }.gamelog-root .panel-status{ font-size: 12.5px; color: var(--muted); margin: 10px 0 0; min-height: 18px; }.gamelog-root .panel-status.ok{ color: var(--ok); }.gamelog-root .panel-status.err{ color: var(--danger); }.gamelog-root .panel-status.warn{ color: var(--warn); }.gamelog-root .code-block{
+  background: var(--bg-2); border: 1px solid var(--border-soft); border-radius: 10px;
+  padding: 12px 13px; font-family: var(--mono); font-size: 12px; line-height: 1.75;
+  color: var(--text-2); margin: 0 0 8px;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}.gamelog-root .c-muted{ color: var(--muted); }.gamelog-root .c-str{ color: var(--ok); }/* ---------------- 抽屉 ---------------- */.gamelog-root .drawer{ position: fixed; inset: 0; z-index: 60; }.gamelog-root .drawer[hidden]{ display: none; }.gamelog-root .drawer-scrim{ position: absolute; inset: 0; background: rgba(4, 7, 13, .62); backdrop-filter: blur(3px); animation: fade .2s ease; }.gamelog-root .drawer-panel{
+  position: absolute; top: 0; right: 0; height: 100%; width: min(560px, 100%);
+  background: var(--bg-2); border-left: 1px solid var(--border);
+  box-shadow: var(--shadow); overflow-y: auto; padding: 22px 24px 60px;
+  animation: slideIn .24s cubic-bezier(.22, .7, .3, 1);
+}@keyframes slideIn{ from { transform: translateX(30px); opacity: .4; } to { transform: none; opacity: 1; } }.gamelog-root .dr-head{ display: flex; gap: 16px; margin-bottom: 16px; }.gamelog-root .dr-cover{
+  width: 132px; flex: none; border-radius: 12px; overflow: hidden;
+  background: var(--surface-3); aspect-ratio: 3/4; position: relative;
+}.gamelog-root .dr-cover img{
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; transition: opacity .25s ease; position: relative; z-index: 1;
+}.gamelog-root .dr-cover img.loaded{ opacity: 1; }.gamelog-root .dr-cover .ph{ position: absolute; inset: 0; background-size: cover; background-position: center; }.gamelog-root .dr-head h2{ margin: 4px 0 6px; font-size: 20px; line-height: 1.25; }.gamelog-root .dr-head .meta{ font-size: 12px; color: var(--muted); display: flex; flex-direction: column; gap: 3px; }.gamelog-root .dr-close{
+  position: absolute; top: 16px; right: 18px; background: var(--surface); border: 1px solid var(--border);
+  color: var(--text-2); width: 32px; height: 32px; border-radius: 9px; cursor: pointer; font-size: 16px;
+  display: grid; place-items: center; z-index: 2;
+}.gamelog-root .dr-close:hover{ color: var(--text); border-color: var(--accent); }.gamelog-root .dr-section{ margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border-soft); }.gamelog-root .dr-section h4{ margin: 0 0 10px; font-size: 13px; color: var(--muted); letter-spacing: .6px; text-transform: uppercase; }.gamelog-root .status-picker{ display: flex; gap: 6px; flex-wrap: wrap; }.gamelog-root .status-btn{
+  appearance: none; cursor: pointer; font: inherit; font-size: 12.5px; border-radius: 999px;
+  padding: 5px 13px; border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+}.gamelog-root .status-btn.is-on{ background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }.gamelog-root .rating-picker{ display: flex; gap: 4px; font-size: 22px; }.gamelog-root .rating-picker button{ background: none; border: 0; cursor: pointer; color: var(--surface-3); padding: 0 1px; line-height: 1; }.gamelog-root .rating-picker button.on{ color: var(--gold); }.gamelog-root .progress-edit{ display: flex; align-items: center; gap: 12px; }.gamelog-root .progress-edit input[type="range"]{ flex: 1; accent-color: var(--accent); }.gamelog-root .progress-edit .pv{ font-variant-numeric: tabular-nums; font-weight: 650; min-width: 46px; text-align: right; }.gamelog-root .dr-actions{ display: flex; gap: 9px; flex-wrap: wrap; margin-top: 16px; }.gamelog-root .dr-logs{ list-style: none; margin: 0; padding: 0; }.gamelog-root .dr-logs li{ border-left: 2px solid var(--border); padding: 2px 0 2px 12px; margin-bottom: 10px; }.gamelog-root .dr-logs .d{ font-size: 11px; color: var(--muted); }.gamelog-root .dr-logs .t{ font-size: 13px; color: var(--text-2); white-space: pre-wrap; }.gamelog-root .genres{ display: flex; gap: 5px; flex-wrap: wrap; }.gamelog-root .genre{ font-size: 11px; padding: 2px 8px; border-radius: 6px; background: var(--surface-3); color: var(--text-2); }.gamelog-root .steam-link{ font-size: 12px; color: var(--accent); text-decoration: none; }.gamelog-root .steam-link:hover{ text-decoration: underline; }/* ---------------- 对话框 ---------------- */.gamelog-root .dialog{
+  border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface);
+  color: var(--text); padding: 0; width: min(460px, calc(100vw - 32px)); box-shadow: var(--shadow);
+}.gamelog-root .dialog::backdrop{ background: rgba(4, 7, 13, .6); backdrop-filter: blur(3px); }.gamelog-root .dialog-inner{ padding: 22px; }.gamelog-root .dialog-inner h3{ margin: 0 0 14px; font-size: 17px; }.gamelog-root .dialog-row{ display: flex; gap: 12px; }.gamelog-root .dialog-row .field{ flex: 1; }.gamelog-root .dialog-actions{ display: flex; justify-content: flex-end; gap: 9px; margin-top: 16px; }.gamelog-root .filedrop{
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  border: 1.5px dashed var(--border); border-radius: var(--radius); padding: 26px 16px;
+  cursor: pointer; text-align: center; color: var(--muted); transition: border-color .15s, background .15s;
+  position: relative; overflow: hidden;
+}.gamelog-root .filedrop:hover, .gamelog-root .filedrop.drag{ border-color: var(--accent); background: var(--accent-soft); }.gamelog-root .filedrop strong{ color: var(--text-2); font-size: 14px; }.gamelog-root .filedrop span{ font-size: 12px; }.gamelog-root .file-input-hidden{
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  opacity: 0; cursor: pointer;
+}/* ---------------- 图表 ---------------- */.gamelog-root .chart-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }.gamelog-root .chart-card{
+  background: var(--surface); border: 1px solid var(--border-soft);
+  border-radius: var(--radius); padding: 18px;
+}.gamelog-root .chart-card h3{ margin: 0 0 2px; font-size: 14.5px; }.gamelog-root .chart-card .cap{ margin: 0 0 14px; font-size: 12px; color: var(--muted); }.gamelog-root .chart-card svg{ width: 100%; height: auto; display: block; overflow: visible; }.gamelog-root .legend{ display: flex; flex-direction: column; gap: 7px; margin-top: 12px; }.gamelog-root .legend-item{ display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-2); }.gamelog-root .legend-item i{ width: 10px; height: 10px; border-radius: 3px; flex: none; }.gamelog-root .legend-item .v{ margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }.gamelog-root .bar-list{ display: flex; flex-direction: column; gap: 9px; }.gamelog-root .bar-item{ display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; font-size: 12.5px; }.gamelog-root .bar-item .lbl{ color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }.gamelog-root .bar-item .val{ color: var(--muted); font-variant-numeric: tabular-nums; }.gamelog-root .bar-item .track{ grid-column: 1 / -1; height: 7px; background: var(--surface-3); border-radius: 99px; overflow: hidden; }.gamelog-root .bar-item .track > i{ display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), #a78bfa); }/* ---------------- Toast ---------------- */.gamelog-root .toast-wrap{ position: fixed; right: 18px; bottom: 18px; z-index: 90; display: flex; flex-direction: column; gap: 9px; }.gamelog-root .toast{
+  background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+  color: var(--text); border-radius: 10px; padding: 10px 15px; font-size: 13px;
+  box-shadow: var(--shadow-sm); max-width: 330px; animation: toastIn .22s ease;
+}.gamelog-root .toast.ok{ border-left-color: var(--ok); }.gamelog-root .toast.err{ border-left-color: var(--danger); }.gamelog-root .toast.warn{ border-left-color: var(--warn); }@keyframes toastIn{ from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }.gamelog-root .site-foot p{ margin: 0; }/* ---------------- 响应式 ---------------- */@media (max-width: 900px){.gamelog-root .hero{ grid-template-columns: 1fr; }.gamelog-root .hero-focus{ width: 100%; }.gamelog-root .tabs{ order: 3; width: 100%; margin-left: 0; justify-content: space-between; }
+}@media (max-width: 640px){.gamelog-root{ font-size: 14px; }.gamelog-root .layout{ padding: 18px 14px 60px; }.gamelog-root .game-grid{ grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }.gamelog-root .hero{ padding: 20px 18px; }.gamelog-root .drawer-panel{ width: 100%; padding: 18px 16px 50px; }.gamelog-root .dr-head{ flex-direction: column; }.gamelog-root .dr-cover{ width: 108px; }.gamelog-root .stat-strip{ grid-template-columns: repeat(2, 1fr); }.gamelog-root .toolbar-right{ width: 100%; margin-left: 0; }.gamelog-root .tab{ padding: 7px 10px; font-size: 13px; }
+}
+
+/* ---------------- 站内适配覆盖 ---------------- */
+.gamelog-root {
+	margin: 0;
+	background: transparent;
+	overflow-x: clip;
+}
+.gamelog-root .layout {
+	max-width: none;
+	padding: 0 0 1rem;
+}
+.gamelog-root .hero::after {
+	background: radial-gradient(
+		circle,
+		color-mix(in srgb, var(--accent) 16%, transparent),
+		transparent 65%
+	);
+}
+.gamelog-root .btn-primary {
+	box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.gamelog-root .badge,
+.gamelog-root .cover-play {
+	background: rgba(8, 10, 16, 0.68);
+}
+.gamelog-root .drawer-scrim {
+	background: rgba(6, 8, 14, 0.55);
+}
+.gamelog-root .dialog::backdrop {
+	background: rgba(6, 8, 14, 0.5);
+}
+.gamelog-root .tabs {
+	margin-left: 0;
+	/* 与页面其它区块一致的分段间距：hero 下方 20px、统计条下方 20px */
+	margin-bottom: 20px;
+	background: var(--surface-2);
+}
+.gamelog-root .site-foot {
+	padding: 1.5rem 0 0;
+	border-top: 1px dashed var(--border);
+	margin-top: 1.5rem;
+}
+

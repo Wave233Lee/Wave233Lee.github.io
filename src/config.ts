@@ -42,6 +42,14 @@ export const siteConfig: SiteConfig = {
 export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
+		{
+			name: "游戏库",
+			url: "/games/", // Steam 游戏库历程簿，站内原生页面
+		},
+		{
+			name: "B站看板",
+			url: "/bili/", // B 站关注观看时长看板，站内原生页面
+		},
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{

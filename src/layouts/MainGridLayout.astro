@@ -22,6 +22,8 @@ interface Props {
 	lang?: string;
 	setOGTypeArticle?: boolean;
 	headings?: MarkdownHeading[];
+	/** 宽版页面：隐藏左侧侧栏与目录，主内容占满整行 */
+	fullWidth?: boolean;
 }
 
 const {
@@ -31,6 +33,7 @@ const {
 	lang,
 	setOGTypeArticle,
 	headings = [],
+	fullWidth = false,
 } = Astro.props;
 const hasBannerCredit =
 	siteConfig.banner.enable && siteConfig.banner.credit.enable;
@@ -39,6 +42,14 @@ const hasBannerLink = !!siteConfig.banner.credit.url;
 const mainPanelTop = siteConfig.banner.enable
 	? `calc(${BANNER_HEIGHT}vh - ${MAIN_PANEL_OVERLAPS_BANNER_HEIGHT}rem)`
 	: "5.5rem";
+
+// 外壳栅格在各页保持一致（侧栏 + 内容两列），宽版页面通过 <main> 上的 layout-full 类
+// 配合 :has() 隐藏侧栏与目录并压成单列——这样站内跳转（swup 只替换 main 容器）时外壳结构不会错位
+const mainGridClass = [
+	"transition duration-700 w-full left-0 right-0 grid grid-rows-[auto_1fr_auto] lg:grid-rows-[auto]",
+	"mx-auto gap-4 px-0 md:px-4",
+	"grid-cols-[17.5rem_auto]",
+].join(" ");
 ---
 
 <Layout title={title} banner={banner} description={description} lang={lang} setOGTypeArticle={setOGTypeArticle}>
@@ -63,8 +74,7 @@ const mainPanelTop = siteConfig.banner.enable
 <div class="absolute w-full z-30 pointer-events-none" style={`top: ${mainPanelTop}`}>
     <!-- The pointer-events-none here prevent blocking the click event of the TOC -->
     <div class="relative max-w-[var(--page-width)] mx-auto pointer-events-auto">
-        <div id="main-grid" class="transition duration-700 w-full left-0 right-0 grid grid-cols-[17.5rem_auto] grid-rows-[auto_1fr_auto] lg:grid-rows-[auto]
-    mx-auto gap-4 px-0 md:px-4"
+        <div id="main-grid" class={mainGridClass}
         >
             <!-- Banner image credit -->
             {hasBannerCredit && <a href={siteConfig.banner.credit.url} id="banner-credit" target="_blank" rel="noopener" aria-label="Visit image source"
@@ -82,7 +92,7 @@ const mainPanelTop = siteConfig.banner.enable
 
             <SideBar class="mb-4 row-start-2 row-end-3 col-span-2 lg:row-start-1 lg:row-end-2 lg:col-span-1 lg:max-w-[17.5rem] onload-animation" headings={headings}></SideBar>
 
-            <main id="swup-container" class="transition-swup-fade col-span-2 lg:col-span-1 overflow-hidden">
+            <main id="swup-container" class:list={["transition-swup-fade col-span-2 lg:col-span-1 overflow-hidden", { "layout-full": fullWidth }]}>
                 <div id="content-wrapper" class="onload-animation">
                     <!-- the overflow-hidden here prevent long text break the layout-->
                     <!-- make id different from windows.swup global property -->
@@ -123,3 +133,22 @@ const mainPanelTop = siteConfig.banner.enable
     </div>
 </div>
 </Layout>
+
+<style is:global>
+    /*
+     * 宽版页面（游戏库 / B站看板）隐藏侧栏与目录，并让主内容占满整行。
+     * 判定条件挂在 <main> 的 layout-full 类上（main 在 swup 容器内，站内跳转会随页面一起替换），
+     * 因此从宽版页面跳到常规页面（或反过来）时，侧栏与目录的出现/隐藏都是即时的。
+     */
+    body:has(main.layout-full) #sidebar {
+        display: none;
+    }
+
+    body:has(main.layout-full) #toc-wrapper {
+        display: none;
+    }
+
+    body:has(main.layout-full) #main-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+</style>

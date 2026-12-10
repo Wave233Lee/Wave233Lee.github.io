@@ -1,0 +1,13 @@
+---
+import GameLogApp from "@components/games/GameLogApp.astro";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+---
+
+<MainGridLayout
+	title="游戏库"
+	description="接入 Steam 游戏库的游玩历程簿：列表、封面、状态筛选与统计，数据保存在浏览器本地。"
+	fullWidth
+>
+	<link slot="head" rel="stylesheet" href="/gamelog/styles.css" />
+	<GameLogApp />
+</MainGridLayout>

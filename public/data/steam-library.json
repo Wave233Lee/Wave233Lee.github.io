@@ -1,0 +1,4585 @@
+{
+  "app": "steam-library",
+  "version": 1,
+  "generatedAt": "2026-12-06T11:52:22.008Z",
+  "steamId": "76561198236119120",
+  "steamId2": null,
+  "profileUrl": "https://steamcommunity.com/profiles/76561198236119120/",
+  "gameCount": 197,
+  "totalPlaytimeHours": 2766,
+  "games": [
+    {
+      "appid": 550,
+      "name": "Left 4 Dead 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg",
+      "playtimeForever": 456,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2016-08-08T05:07:01.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2009,
+      "shortDescription": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 570,
+      "name": "Dota 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg",
+      "playtimeForever": 3047,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-08-15T11:01:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "策略",
+        "免费开玩"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "每一天全球有数百万玩家化为一百余名Dota英雄展开大战。不论是游戏时间刚满10小时还是1000小时，比赛中总能找到新鲜感。定期的更新则保证游戏性、功能和英雄都能持续发展，Dota 2已真正地焕发了生命。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 620,
+      "name": "Portal 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/620/header.jpg",
+      "playtimeForever": 95,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-06-26T12:40:16.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2011,
+      "shortDescription": "“终身测试计划”现已升级，您可以为您自己或您的好友设计合作谜题！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3590,
+      "name": "Plants vs. Zombies: Game of the Year",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3590/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3590/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3590/header.jpg",
+      "playtimeForever": 423,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-03-20T07:41:21.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "策略"
+      ],
+      "releaseYear": 2009,
+      "shortDescription": "来自曾开发过宝石迷阵和幻幻球的宝开公司的全新动作策略游戏！ 可怕的僵尸即将入侵你的家，唯一的防御方式就是你栽种的植物！武装你的植物，切换他们不同的功能，诸如强悍的豌豆射手或樱桃炸弹，更加快速有效的将僵尸阻挡在入侵的道路上。不同的敌人，不同的玩法构成五种不同的游戏模式，加之夕阳、浓雾以及泳池之类的障碍增加了其挑战性，奇特的游戏乐趣永无止境！ 独特的五种游戏模式：冒险，迷你，益智，生存，再加上毫无压力的禅境花园 多达 50 个的冒险模式关卡设定，从白天到夜晚再到浓雾，从房顶到游泳池，场景变化多样 游戏共有 26 种不同的僵尸敌人，包括撑杆僵尸，潜水僵尸和开着车子的雪橇车僵尸等，使游戏更具挑战性 49 种功能强大，互不相同的植物，并可收集硬币购买宠物蜗牛，升级道具等多种道具！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 8870,
+      "name": "BioShock Infinite",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/8870/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/8870/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/8870/header.jpg",
+      "playtimeForever": 618,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-01-29T16:34:53.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 8930,
+      "name": "Sid Meier's Civilization V",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/8930/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/8930/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/8930/header.jpg",
+      "playtimeForever": 2057,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2018-11-14T08:17:43.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "策略"
+      ],
+      "releaseYear": 2010,
+      "shortDescription": "创建、探索、并下载新的玩家自制地图、场景、界面，等等！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 17410,
+      "name": "Mirror's Edge",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/17410/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/17410/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/17410/header.jpg",
+      "playtimeForever": 150,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-06-08T14:02:35.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2009,
+      "shortDescription": "In a city where information is heavily monitored, couriers called Runners transport sensitive data. In this seemingly utopian paradise, a crime has been committed, &amp; you are being hunted. You are a Runner called Faith and this innovative first-person action-adventure is your story.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 34330,
+      "name": "Total War: SHOGUN 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/34330/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/34330/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/34330/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 35700,
+      "name": "Trine",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/35700/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/35700/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/35700/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "releaseYear": 2009,
+      "shortDescription": "Three Heroes make their way through dangers untold in a fairytale world of great castles and strange machinery, featuring physics-based puzzles, beautiful sights and online and local co-op.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 35720,
+      "name": "Trine 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/35720/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/35720/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/35720/header.jpg",
+      "playtimeForever": 36,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-09-04T08:01:48.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "Three Heroes make their way through a fairytale world of forgotten ruins, scheming goblins and incredible contraptions, featuring physics-based puzzles, beautiful sights and online and local co-op.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 48000,
+      "name": "LIMBO",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/48000/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/48000/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/48000/header.jpg",
+      "playtimeForever": 199,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2016-09-29T12:34:32.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2011,
+      "shortDescription": "姐姐命运不明，男孩进入了地狱边境",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 105600,
+      "name": "Terraria",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg",
+      "playtimeForever": 611,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-05-23T06:45:21.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2011,
+      "shortDescription": "挖掘，战斗，探索，建造！在这个动感十足的冒险游戏里没有什么是不可能的。四人包依然可用！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 203160,
+      "name": "Tomb Raider",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/203160/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/203160/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/203160/header.jpg",
+      "playtimeForever": 447,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-03-31T16:27:26.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "《古墓丽影》探索了劳拉·克劳馥紧张的起源故事，以及她从年轻女人变为坚强生存者的成长过程。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 208650,
+      "name": "Batman™: Arkham Knight",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/208650/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/208650/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/208650/header.jpg",
+      "playtimeForever": 331,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2018-09-21T10:11:03.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "《蝙蝠侠™：阿卡姆骑士》将 Rocksteady Studios 获奖的“阿卡姆”三部曲带入史诗般的结局。《蝙蝠侠：阿卡姆骑士》新世代平台独占游戏，将有 Rocksteady 专门设计的蝙蝠车。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 214560,
+      "name": "Mark of the Ninja",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/214560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/214560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/214560/header.jpg",
+      "playtimeForever": 581,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2016-12-06T15:12:02.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": null,
+      "shortDescription": "In Mark of the Ninja, you'll know what it is to truly be a ninja. You must be silent, agile and clever to outwit your opponents in a world of gorgeous scenery and flowing animation. Marked with cursed tattoos giving you heightened senses, every situation presents you with options.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 222940,
+      "name": "THE KING OF FIGHTERS XIII STEAM EDITION",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/222940/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/222940/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/222940/header.jpg",
+      "playtimeForever": 460,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-11-19T14:46:42.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "[[i]i]“THE KING OF FIGHTERS XIII”[/i], SNK PLAYMORE’s flagship 2D versus fighting title returns in an ultimate version on Steam!!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 223850,
+      "name": "3DMark",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/223850/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/223850/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/223850/header.jpg",
+      "playtimeForever": 273,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-11-17T16:09:42.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "实用工具"
+      ],
+      "releaseYear": null,
+      "shortDescription": "3DMark 适用于希望从硬件中获得更多收益的游戏玩家，超频者和系统构建商。 3DMark拥有广泛的基准测试，可满足您测试 PC 性能所需的一切.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 238320,
+      "name": "Outlast",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/238320/header.jpg",
+      "playtimeForever": 207,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-09-04T04:56:31.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 242700,
+      "name": "Injustice: Gods Among Us Ultimate Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/242700/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/242700/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/242700/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2013,
+      "shortDescription": "《不义联盟：我们心中的神》终极版是 NetherRealm Studios 最新的大胆格斗游戏作品。本版本有 6 个新的角色，超过 30 种新的造型以及 60 种新的 S.T.A.R. 实验室任务。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/header.jpg",
+      "playtimeForever": 462,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-01-16T10:47:50.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "The Binding of Isaac: Rebirth is a randomly generated action RPG shooter with heavy Rogue-like elements. Following Isaac on his journey players will find bizarre treasures that change Isaac’s form giving him super human abilities and enabling him to fight off droves of mysterious creatures, discover secrets and fight his way to safety.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 261570,
+      "name": "Ori and the Blind Forest",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/261570/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/261570/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/261570/header.jpg",
+      "playtimeForever": 1427,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-11-18T11:23:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "「Ori and the Blind Forest」是 Moon Studios 為個人電腦量身訂做的動作平台遊戲。在這個充滿美麗視覺效果的遊戲中，訴說著一位勇敢小孤兒的冒險故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 263300,
+      "name": "BlazBlue: Calamity Trigger",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/263300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/263300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/263300/header.jpg",
+      "playtimeForever": 157,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-01-10T04:39:46.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "The first hi-res 2D fighter from the creators of the Guilty Gear series! BlazBlue is a traditional 2D fighter where two characters participate in a duel.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 271590,
+      "name": "Grand Theft Auto V Legacy",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+      "playtimeForever": 23,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-12-06T15:24:23.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "PC 版Grand Theft Auto V 能够以超越 4K 的最高分辨率和 60 帧每秒的帧率，为您呈现屡获殊荣、令人痴迷的游戏世界——洛桑托斯市和布雷恩郡。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 273350,
+      "name": "Evolve Stage 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/273350/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/273350/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/273350/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "免费开玩"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "通过《Evolve Stage 2》免费畅玩《Evolve》！《Evolve Stage 2》是下一代免费多人射击游戏，其采用令人欲罢不能的 4v1 模式。一头由玩家控制的怪物要躲避四位各有所长的猎人小队，并通过计谋取胜。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 275850,
+      "name": "No Man's Sky",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/275850/header.jpg",
+      "playtimeForever": 264,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-10-14T13:30:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "《无人深空》是一款打破边界的科幻游戏，通过创新的随机生成技术，打造了一个无尽宇宙供玩家自由探索，玩家可以穿越星际、挖掘未知星球、建立基地并与神秘外星生物共生，每个探险家都将书写属于自己的宇宙传奇。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 278080,
+      "name": "DYNASTY WARRIORS 8: Xtreme Legends Complete Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/278080/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/278080/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/278080/header.jpg",
+      "playtimeForever": 637,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-06-16T14:01:59.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "一次就能畅享一骑当千的爽快动作『真‧三国无双７』与新增丰富要素的『猛将传』两款游戏！ 除了有魏、吴、蜀、晋等各势力的戏剧性故事发展之外，更新增了描绘三国志最强武将「吕布」的生存之道的剧本！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 286690,
+      "name": "Metro 2033 Redux",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/286690/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/286690/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/286690/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "2013年，末日灾难摧毁了这个世界，几乎消灭了所有人类，并将地球表面变成了充满污染的废土。寥寥可数的幸存者前往莫斯科地底深处避难，人类文明也因此进入新的黑暗时代。现在，时间来到2033年。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 287390,
+      "name": "Metro: Last Light Redux",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/287390/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/287390/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/287390/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "时间来到2034年。在末日后的莫斯科废墟地底，幸存的人类面临无所不在的生命威胁，这些危险不仅源自外头，也来自内部。变异怪物在荒凉地表下的墓穴中伺机而动，并在有毒的天空中狩猎。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 289650,
+      "name": "Assassin's Creed Unity",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/289650/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/289650/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/289650/header.jpg",
+      "playtimeForever": 519,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-04-19T06:53:06.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "巴黎，1789 年。在这款动作冒险游戏中，以阿尔诺·多里安的视角，亲历法国大革命的风云。化身刺客，为拯救祖国，揭穿革命幕后黑手的面纱。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 292030,
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+      "playtimeForever": 1255,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-10-10T17:52:17.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 294810,
+      "name": "BlazBlue: Continuum Shift Extend",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/294810/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/294810/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/294810/header.jpg",
+      "playtimeForever": 185,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-01-10T07:48:17.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "2D格斗最高峰BLAZBLUE系列，CONTINUUM SHIFT EXTEND现已在STEAM上登场了！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 304390,
+      "name": "FOR HONOR",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/304390/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/304390/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/304390/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "《荣耀战魂》是一款开创性的多人团队近战 PVP 游戏。骑士、武士、维京人、武林以及更多阵营将在永无止境的沙场中厮杀。挑选独具特色的英雄，征服紧张刺激的 4v4、2v2 与 1v1 对战。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 305050,
+      "name": "Outland",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/305050/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/305050/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/305050/header.jpg",
+      "playtimeForever": 58,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-09-04T07:52:39.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "Outland is a fast-paced, dynamic platformer where the player uses powers of light and dark in an epic journey to save the world from forces of chaos.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 319630,
+      "name": "Life is Strange™",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/319630/header.jpg",
+      "playtimeForever": 45,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2017-05-16T13:39:00.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "Episode 1 now FREE! Life is Strange is an award-winning and critically acclaimed episodic adventure game that allows the player to rewind time and affect the past, present and future.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 319910,
+      "name": "Trine 3: The Artifacts of Power",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/319910/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/319910/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/319910/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "《三位一体 3: 权力圣器》是一款集动作、谜题和探险于一身的平台游戏，是获奖无数的《三位一体》和《三位一体 2》的续集。在全新探险中，和三位英雄重新团聚，并体验首次应用全 3D 的游戏模式！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 322330,
+      "name": "Don't Starve Together",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/header.jpg",
+      "playtimeForever": 1220,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2017-11-22T04:35:01.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "在绝不妥协的荒野生存游戏《饥荒》的多人联机版中一起战斗、耕种、建设和探索吧。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 323580,
+      "name": "Jotun: Valhalla Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/323580/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/323580/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/323580/header.jpg",
+      "playtimeForever": 61,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2018-05-27T06:24:17.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "巨人约顿是一部基于北欧神话的手绘风格动作冒险游戏。在巨人约顿中，你将扮演托拉，一位死的毫无荣耀的维京战士，她必须再次向诸神证明自己以便能进入英灵殿。打动诸神吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 329050,
+      "name": "Devil May Cry 4 Special Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/329050/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/329050/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/329050/header.jpg",
+      "playtimeForever": 328,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-04-01T03:11:46.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "超华丽的Stylish Action游戏《DMC4》已回归，甚至比以往更好，增加新的操作角色和游戏模式。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 333600,
+      "name": "NEKOPARA Vol. 1",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/333600/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/333600/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/333600/header.jpg",
+      "playtimeForever": 17,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-07T18:30:01.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2014,
+      "shortDescription": "水無月嘉祥離開了經營著具有悠久傳統的和菓子老店的老家， 決心以西點師的身分，獨力開一間自己的蛋糕店&quot;La Soleil&quot;。 但是從老家寄來的搬家行李裡頭， 竟然混進了兩隻以前在老家養的人型貓，巧克力與香草。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 348550,
+      "name": "GUILTY GEAR XX ACCENT CORE PLUS R",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/348550/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/348550/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/348550/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "Ultimate battle action, and the epitome of the GUILTY GEAR XX series now on Steam! Bonus soundtracks included!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 349040,
+      "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/349040/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/349040/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/349040/header.jpg",
+      "playtimeForever": 85,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-06-18T15:51:46.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "备受好评的终极风暴系列最新作品， 将带领您踏上一场精彩多变的惊险旅程。 透过全新改良的战斗系统，深入体验您所欣赏到的史诗级战斗！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 351970,
+      "name": "Tales of Zestiria",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/351970/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/351970/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/351970/header.jpg",
+      "playtimeForever": 3711,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-01-22T15:22:43.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "身處在戰爭與政治衝突不斷的世界裡，義無反顧地接下導師重擔、對抗人類的無知罪惡，保護您的世界不受「汙穢」危害，並重新凝聚人類和天族。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 367520,
+      "name": "Hollow Knight",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "在《空洞骑士》中打造属于自己的冒险之旅！穿越一个庞大却废弃的属于昆虫与英雄的王国，开启史诗般的冒险旅程。探索幽深的洞穴，与被感染的生物战斗，结识友好又奇异的昆虫，整个游戏都是经典的手绘 2D 风格。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 368500,
+      "name": "Assassin's Creed Syndicate",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/368500/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/368500/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/368500/header.jpg",
+      "playtimeForever": 3075,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-10-17T05:17:40.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "伦敦，1868 年。在工业革命的时代统领黑道组织，不断扩张影响力，在充满暴力、阴谋和战斗的惊心动魄冒险中，打破束缚伦敦的腐败与黑暗。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 374320,
+      "name": "DARK SOULS™ III",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/374320/header.jpg",
+      "playtimeForever": 418,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-10-22T11:29:34.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "Dark Souls即将推出极具话题性及代表性的系列新作。 作好准备，再次拥抱黑暗！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 376300,
+      "name": "GUILTY GEAR Xrd -SIGN-",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/376300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/376300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/376300/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "久等了。终于来啦！［罪恶装备未知次元-征兆］在Steam上隆重登场！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 384300,
+      "name": "CPUCores :: Maximize Your FPS",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/384300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/384300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/384300/header.jpg",
+      "playtimeForever": 2365,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2018-11-29T09:29:04.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "设计和插画",
+        "实用工具"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "最大化您的FPS ::使用CPUCores隔离和限制OS +非游戏进程，并专门为您的游戏使用CPU资源！ CPUCores完全集成了Steam游戏。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 385800,
+      "name": "NEKOPARA Vol. 0",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/385800/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/385800/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/385800/header.jpg",
+      "playtimeForever": 6,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-07T18:12:09.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "Please note that NEKOPARA Vol. 0 is a fandisc for NEKOPARA Vol. 1What's NEKOPARA? Why, it's a cat paradise! This is a story just before Kashou opened &quot;La Soleil&quot;.Enjoy a page from the leisurely, daily lives of Shigure and the Minaduki household's catgirls!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 388750,
+      "name": "BlazBlue: Chronophantasma Extend",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/388750/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/388750/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/388750/header.jpg",
+      "playtimeForever": 103,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-02-17T10:54:01.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "‘BLAZBLUE CHRONOPHANTASMA EXTEND’是 2D格斗和视觉小说结合的BLAZBLUE系列的第六个作品。包括2个新角色参战总共有28个角色可选择，还增加了丰富多彩的追加要素可称为 CHRONOPHANTASMA系列的最高峰！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 391220,
+      "name": "Rise of the Tomb Raider",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/391220/header.jpg",
+      "playtimeForever": 56,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-01T16:25:58.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "《古墓丽影：崛起》20 周年纪念版包括基础游戏和以全新内容为特色的季票。您可以在全新的“血缘”故事中探索克劳馥庄园，并在“劳拉的梦魇”中保护其免受僵尸入侵。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 391540,
+      "name": "Undertale",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg",
+      "playtimeForever": 42,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-12-24T10:09:23.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2015,
+      "shortDescription": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 397540,
+      "name": "Borderlands 3",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/397540/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/397540/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/397540/header.jpg",
+      "playtimeForever": 105,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-04-25T15:23:00.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "射击夺宝游戏的鼻祖回归了，为您带来无穷无尽的枪械和一场躁动无限的全新冒险旅途！扮演四位全新的秘藏猎人之一，在新世界中横行霸道并击败敌人吧！每一位都拥有颇具深度的技能树、能力以及自订选项。您可以单人游玩或是和好友一同与疯狂的敌人作战夺取成堆的战利品，并从星系最为残忍的邪教领袖手中拯救家园。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 412020,
+      "name": "Metro Exodus",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "逃出支离破碎的莫斯科地铁废墟，在后启示录的俄罗斯荒野中，踏上横跨大陆的史诗之旅。探索广袤无际的关卡，沉浸在沙盒式生存体验中，在有史以来最精彩的地铁系列故事中历经长达一年的宏大冒险。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 412830,
+      "name": "STEINS;GATE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/412830/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/412830/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/412830/header.jpg",
+      "playtimeForever": 134,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-07T12:28:26.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "由5pb.和nitroplus共同开发的《STEINS;GATE》曾被Famitsu杂志授予年度优秀游戏奖项，并在Famitsu读者调查中被评为最煽情的“催泪游戏”。如此扣人心弦的视觉小说游戏，现已被改编为漫画、动画及剧场版等。 如今终于登陆Steam！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+      "playtimeForever": 1077,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-10-04T08:33:46.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "你继承了你爷爷在星露谷留下的老旧农场。带着爷爷留下的残旧工具和几枚硬币开始了你的新生活。你能适应这小镇上的生活并且将这个杂草丛生的老旧农场变成一个繁荣的家吗？",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 413410,
+      "name": "Danganronpa: Trigger Happy Havoc",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/413410/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/413410/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/413410/header.jpg",
+      "playtimeForever": 360,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-01T07:47:44.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "Investigate murders, search for clues and talk to your classmates to prepare for trial. There, you'll engage in deadly wordplay, going back and forth with suspects. Dissect their statements and fire their words back at them to expose their lies! There's only one way to survive—pull the trigger.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 413420,
+      "name": "Danganronpa 2: Goodbye Despair",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/413420/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/413420/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/413420/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "Jabberwock Island—You and your classmates were ready for fun in the sun until Monokuma returned to restart his murderous game! Trapped in a kill-or-be-killed situation, your only hope rests in solving the island’s mysteries.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 418240,
+      "name": "Shadow Tactics: Blades of the Shogun",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418240/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/418240/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/418240/header.jpg",
+      "playtimeForever": 15,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-11-19T13:58:16.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "策略"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "1615年，日本处在幕府时代。一个新的幕府将军获得了统治日本的权力，而且极力地维护和平。为了与阴谋和叛变势力作斗争，他招募了五位专门从事暗杀、蓄意破坏和间谍活动的人才，他们在其擅长领域上均身怀绝技。但他们愿意以和平的名义来做出多少牺牲呢？",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 418340,
+      "name": "RWBY: Grimm Eclipse",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418340/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/418340/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/418340/header.jpg",
+      "playtimeForever": 479,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-06-26T12:43:30.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "RWBY: GRIMM ECLIPSE is a 4 player, online co-op, hack and slash game based upon Rooster Teeth’s international hit series RWBY.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 418370,
+      "name": "Resident Evil 7 Biohazard",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "于美国南部的一间被废置的农舍，腐烂的墙身渗透着一股恐怖及孤独的氛围。 「7」标志着全新的恐怖求生体验，以及玩家视觉切换为更骇人的「隔离视觉」模式。有赖RE工程部的努力，恐怖的写实感提升至一个全新的境界。让你进入恐怖求生的新世界。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 420110,
+      "name": "NEKOPARA Vol. 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/420110/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/420110/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/420110/header.jpg",
+      "playtimeForever": 8,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-07T18:39:37.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "由水無月嘉祥經營的蛋糕店「Soleil」，今天也在水無月家貓娘四姊妹＋妹妹時雨的幫忙下努力營業著。 嘴巴壞又不坦率，但實際上十項全能又愛護妹妹的長女紅豆， 以及正直又努力，可是卻笨手笨腳又愛逞強的四女椰子， 過去在姊妹中感情最好的這兩隻貓娘，不知何時開始變成了一對成天吵不膩的歡喜冤家。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 424280,
+      "name": "Iron Snout",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/424280/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/424280/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/424280/header.jpg",
+      "playtimeForever": 47,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2018-05-22T04:35:52.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立",
+        "免费开玩"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "使用键盘控制一只超级猪打败成百上千匹狼，这款战斗游戏非常好玩，容易上瘾！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 424840,
+      "name": "Little Nightmares",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/424840/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/424840/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/424840/header.jpg",
+      "playtimeForever": 19,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-01-22T14:16:18.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "Take on the role of Six, a lone child lost in a massive metal vessel known as the Maw, surrounded by dangerous, distorted versions of adults. You’ll need to do your best to escape in one piece or your fate will be worse than you ever dared dream.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 429660,
+      "name": "Tales of Berseria",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/429660/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/429660/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/429660/header.jpg",
+      "playtimeForever": 47,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-11-19T14:16:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "Players embark on a journey of self-discovery as they assume the role of Velvet, a young woman whose once kind demeanor has been replaced and overcome with a festering anger and hatred after a traumatic experience three years prior to the events within Tales of Berseria.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg",
+      "playtimeForever": 1652,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-29T01:58:13.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "动画制作和建模",
+        "设计和插画",
+        "照片编辑",
+        "实用工具"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "您可以在桌面上使用惊艳的动态壁纸。可以将您自己的图片制成动画以创建新壁纸，或导入视频/网站并在 Steam 创意工坊上分享！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 437000,
+      "name": "GUILTY GEAR 2 -OVERTURE-",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/437000/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/437000/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/437000/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "经典近战大乱斗动作游戏，现已登陆STEAM平台！！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 460790,
+      "name": "Bayonetta",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/460790/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/460790/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/460790/header.jpg",
+      "playtimeForever": 327,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-06-25T11:39:00.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "PlatinumGames 向全宇宙欢呼，他们的动作游戏扛鼎之作终于驾临 PC。在解锁的 HD 分辨率和 60fps 的速率下，感受超越顶级超热动作游戏。终极游戏模式：变坏的感觉真好。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 485510,
+      "name": "Nioh: Complete Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/485510/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/485510/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/485510/header.jpg",
+      "playtimeForever": 220,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-02-17T11:13:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "以贼人嚣张跋扈，妖怪四处蠢动的幽玄日本战国时代为舞台的黑暗风格战国动作RPG，史实人物「三浦按针」为蓝本的金发碧眼武士「威廉」以及历经几番死斗的故事。除战国时代末期史实为基础外，实际存在的武将也将登场，深奥札实的故事，紧张感与极高的成就感，足以称之为「战国殊死游戏」。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 501300,
+      "name": "What Remains of Edith Finch",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/501300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/501300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/501300/header.jpg",
+      "playtimeForever": 32,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-01-22T14:39:23.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "《What Remains of Edith Finch》是一系列诡异的故事，讲述了华盛顿州一个家族的种种怪谈。玩家扮演的 Edith 将进入 Finch 家族的大宅调查家族历史，试图弄明白为什么她是这个家族最后一个活着的人。在这个过程中，一个又一个故事被揭开。这些故事的年代从遥远的过去跨越至今，每揭开一个故事，玩家都会体验到一名新的家族成员在死亡当日的生活。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 508190,
+      "name": "Dragon Knight",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/508190/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/508190/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/508190/header.jpg",
+      "playtimeForever": 97,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-01-28T17:41:04.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 518790,
+      "name": "theHunter: Call of the Wild™",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/518790/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/518790/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/518790/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "模拟",
+        "体育"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "走进一个动态的开放世界，体验原汁原味的狩猎之旅，这里的一切都会因你的一举一动而做出反应。追踪猎物、随机应对突发遭遇，可独自探索或与好友同行，成为真正的狩猎大师。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 520440,
+      "name": "GUILTY GEAR Xrd REV 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/520440/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/520440/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/520440/header.jpg",
+      "playtimeForever": 87,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-02-19T16:11:14.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "拥有非凡的3D动画画质与充实的游戏模式，新世代对战格斗游戏“罪恶装备 未知次元 -启示2-”隆重登场！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 524220,
+      "name": "NieR:Automata™",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/524220/header.jpg",
+      "playtimeForever": 342,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-01T09:17:12.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "《NieR:Automata》讲述了机器人 2B、9S 和 A2 的故事，以及他们为夺回遭强大机械生命体占领、由机器驱动的反乌托邦而进行的战斗。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 546560,
+      "name": "Half-Life: Alyx",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/546560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/546560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/546560/header.jpg",
+      "playtimeForever": 28,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-06-20T17:43:24.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "Valve 携 VR 大作《半衰期：爱莉克斯》重磅回归《半衰期》系列。 这个战斗故事发生在《半衰期》和《半衰期2》之间，是与邪恶的外星种族联合军之间看似毫无胜算的较量。 扮演爱莉克斯·凡斯，人类存活下去的唯一希望。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 552500,
+      "name": "Warhammer: Vermintide 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/552500/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/552500/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552500/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "这款精彩的近战动作游戏是广受赞誉的 Vermintide 的续作，将用视觉上的冲击为第一人称合作游戏带来崭新的定义。现在就加入战斗吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 553640,
+      "name": "ICEY",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/553640/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/553640/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/553640/header.jpg",
+      "playtimeForever": 150,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-12-26T05:01:10.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2016,
+      "shortDescription": "《ICEY》是一款2D横版ACT+META游戏，跟随旁白的指示，通过ICEY的眼睛去看，去战斗并发掘在游戏中世界的真相。你可以通过对抗旁白的指示，思考何为游戏、何为真相等等命题。在游戏中，你扮演的是ICEY，而非“你自己”。当然你也可以扮演“你自己”，而非ICEY。 一切，由你决定。你，准备好了吗？",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 555950,
+      "name": "Danganronpa Another Episode: Ultra Despair Girls",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/555950/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/555950/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/555950/header.jpg",
+      "playtimeForever": 84,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-09-05T15:30:49.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "Komaru Naegi has been imprisoned inside a mysterious apartment for over a year. Her rescue is derailed when hundreds of Monokumas suddenly attack. She teams up with Toko Fukawa to survive the rampaging Monokumas, escape the crafty Monokuma Kids, and uncover the secrets of the city.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 567640,
+      "name": "Danganronpa V3: Killing Harmony",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/567640/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/567640/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/567640/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "《枪弹辩驳》开启全新篇章！ 《新枪弹辩驳V3 大家自相残杀的新学期》简介",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 578080,
+      "name": "PUBG: BATTLEGROUNDS",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
+      "playtimeForever": 14075,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-03-23T13:20:20.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "免费开玩"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "《PUBG》，这款引领战术竞技热潮、紧张刺激的胜者为王射击游戏，现已开放免费游玩！在丰富多变的地图中降落，搜寻独特武器和物资，在不断缩小的安全区中求生，每个转角都可能是你的末路。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 582010,
+      "name": "Monster Hunter: World",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/582010/header.jpg",
+      "playtimeForever": 28569,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-04-07T16:22:34.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "新的生命之地。狩猎, 就是本能! 「Monster Hunter: World」中,玩家可以体验终极的狩猎生活,活用新建构的世界中各种各样的地形与生态环境享受狩猎的惊喜与兴奋。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 582160,
+      "name": "Assassin's Creed Origins",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/582160/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/582160/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/582160/header.jpg",
+      "playtimeForever": 652,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-07-17T12:56:43.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "在这款动作冒险游戏中，尽情探索古埃及。挑战强敌、揭穿阴谋，探索刺客兄弟会的起源故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 586140,
+      "name": "BlazBlue Centralfiction",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/586140/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/586140/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/586140/header.jpg",
+      "playtimeForever": 101,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-04-05T17:03:22.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "受到广大好评的《BLAZBLUE（苍翼默示录）》系列之“CENTRALFICTION（神观之梦）”。苍之物语完结篇，世界隐藏的真相即将揭开！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 588650,
+      "name": "Dead Cells",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/588650/header.jpg",
+      "playtimeForever": 293,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-12-12T06:29:01.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "《死亡细胞》是一款融合了Roguelite和银河恶魔城元素的平台动作游戏。你将在游戏中探索一个庞大而不断变化的城堡……当然，前提是你能在这款2D轻度魂系游戏中战胜那些拦路的强敌们。别想着存档了——杀戮、死亡、反省，周而复始。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 601150,
+      "name": "Devil May Cry 5",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/601150/header.jpg",
+      "playtimeForever": 374,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-02-16T08:46:53.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "最强的恶魔猎人强势回归！动作游戏迷翘首以待，传说中的Stylish Action《Devil May Cry》终于復活！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 602520,
+      "name": "NEKOPARA Vol. 3",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/602520/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/602520/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/602520/header.jpg",
+      "playtimeForever": 12,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-20T16:18:39.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "水無月嘉祥所經營的蛋糕店『Soleil』裡的貓娘情人持續增加，今天也好評營業中。 自尊心很強、高傲又時髦的貓娘次女楓， 與總是陷入妄想獨自一人暴走的三女桂。 兩隻貓在姊妹之中的關係如同至交好友一般，因為一些契機而對夢想感到煩惱的楓， 想成為摯友的助力卻不知該怎麼做才好的桂，描繪一起朝著夢想成長的姊妹倆以及家人間的羈絆， 稍微有點Ｈ又溫暖人心的貓娘戀愛喜劇今天也開張囉！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 607890,
+      "name": "Sword Art Online: Hollow Realization Deluxe Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/607890/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/607890/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/607890/header.jpg",
+      "playtimeForever": 503,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-10-24T12:14:57.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "角色扮演"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "2026年，全新的VRMMORPG游戏「Sword Art: Origin」正式上线。 桐人在游戏中遇上一位神秘NPC，并收到不明讯息。 这游戏，早已和他之前玩过的不同……",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 626690,
+      "name": "Sword Art Online: Fatal Bullet",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/626690/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/626690/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/626690/header.jpg",
+      "playtimeForever": 183,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-10-27T13:03:27.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "SAO游戏最新作品是「您」化身为主角的TPSRPG。在枪械与钢铁的世界──《Gun Gale Online》中，作为桐人他们的战友出生入死，并以英雄为目标向前迈进。依照自己喜好成长虚拟角色，并灵活运用多样化的武器，在您专属的战场中幸存下来吧。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 632470,
+      "name": "Disco Elysium",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/632470/header.jpg",
+      "playtimeForever": 148,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-07-17T12:53:20.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "《极乐迪斯科 - 最终剪辑版（Disco Elysium - The Final Cut）》是一款极具创新性的开放世界RPG。扮演身怀绝技的警探，穿梭在城市街区间，谱写属于自己的篇章。讯问那些让你无法忘却的角色，勘破凶案，或是受贿沉沦。当英雄，还是做败类，由你来定。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 644560,
+      "name": "Mirror",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/644560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/644560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/644560/header.jpg",
+      "playtimeForever": 870,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-11-16T21:12:50.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 646570,
+      "name": "Slay the Spire",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/646570/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/646570/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/646570/header.jpg",
+      "playtimeForever": 12757,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-11-19T13:32:50.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "策略"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "我们将卡牌游戏与Roguelike游戏融为一体，制作出了这款最棒的单机组牌游戏。打造出独一无二的牌组、遇见无数离奇的生物、发现威力强大的遗物、去屠戮这座高塔吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 648800,
+      "name": "Raft",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/header.jpg",
+      "playtimeForever": 3420,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-09-09T14:24:46.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "Raft™ throws you and your friends into an epic oceanic adventure! Alone or together, players battle to survive a perilous voyage across a vast sea! Gather debris, scavenge reefs and build your own floating home, but be wary of the man-eating sharks!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 654310,
+      "name": "For Honor - Public Test",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/654310/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/654310/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/654310/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 676420,
+      "name": "SiNKR",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/676420/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/676420/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/676420/header.jpg",
+      "playtimeForever": 37,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-05-12T14:46:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "releaseYear": 2017,
+      "shortDescription": "SiNKR 是一款以极简主义为主的益智游戏。玩家主要是要使用各种方法来沉没游戏中的冰球。游戏更以舒缓的音乐来回应玩家在游戏中的动作。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 678960,
+      "name": "CODE VEIN",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/678960/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/678960/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/678960/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "时间在近未来，因为“审判荆棘”的出现，世界步向毁灭，名为“VEIN”的封闭土地相应而生。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 683320,
+      "name": "GRIS",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/683320/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/683320/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/683320/header.jpg",
+      "playtimeForever": 15,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-12-12T16:55:20.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "Gris是一个充满希望的小姑娘，她由于生活中痛苦的经历而迷失于自己的世界里。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 690640,
+      "name": "Trine 4: The Nightmare Prince",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/690640/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/690640/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/690640/header.jpg",
+      "playtimeForever": 668,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-10-17T15:24:55.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "The best-selling Trine series returns to the magic of 2.5D! Join three iconic heroes as they set off on a quest through fantastical fairytale landscapes to save the world from the Nightmare Prince's shadows.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 692850,
+      "name": "Bloodstained: Ritual of the Night",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/692850/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/692850/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/692850/header.jpg",
+      "playtimeForever": 689,
+      "playtime2Weeks": 216,
+      "lastPlayed": "2026-12-05T17:09:35.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "《赤痕·：夜之仪式》是一款以探索为主的横向卷轴动作角色扮演游戏，由五十岚孝司亲手打造，该游戏由505 Games进行全球发行。扮演米莉娅姆，一个被炼金术士诅咒而导致身体正慢慢变成水晶的孤儿。通过奋力战斗闯过一座充满恶魔的城堡，击败城堡的主人，拯救自己以及全人类。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 732370,
+      "name": "Juicy Realm",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/732370/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/732370/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/732370/header.jpg",
+      "playtimeForever": 116,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-05-09T13:20:38.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "一款满世界打奇异水果敌人的动作游戏，在这个世界里，动物跟植物的界限已被打破，一场食物链的颠覆拉开了序幕。人类不得不在第一个发现异化植物的区域建立前哨站并开始调查，军方也准备了数目众多的强大武器，由你带领一支先遣军开始了一场旷日持久的拉锯战。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 736190,
+      "name": "Chinese Parents",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/736190/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/736190/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/736190/header.jpg",
+      "playtimeForever": 835,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-26T15:55:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "这是一款轻松休闲的模拟养成游戏，模拟从出生到成人这段过程，探讨孩子与父母之间的关系。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 738540,
+      "name": "Tales of Vesperia: Definitive Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/738540/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/738540/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/738540/header.jpg",
+      "playtimeForever": 39,
+      "playtime2Weeks": 39,
+      "lastPlayed": "2026-12-05T13:54:10.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "「传奇」系列首屈一指的热门大作，经过10年再次回归！ 收录许多原版发布的服装下载内容！ 重新沉浸在画面更加美丽，贯彻「正义」的感人故事中吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 740130,
+      "name": "Tales of ARISE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/740130/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/740130/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/740130/header.jpg",
+      "playtimeForever": 3149,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-03-31T16:26:38.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "３００年的暴政、不明面具、遗失的痛觉与记忆。化身为强大火焰之剑的唯一使用者，与不可碰触的少女及伙伴们一起挺身对抗压迫者吧。以新世代技术描绘出表情生动的角色，一个关于解放的战斗故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 750920,
+      "name": "Shadow of the Tomb Raider",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/750920/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/750920/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/750920/header.jpg",
+      "playtimeForever": 69,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-02T17:57:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "劳拉·克劳馥一路狂奔，拯救世界免遭玛雅预言中的天灾摧毁，她终将迎接命运，成长为命中注定的古墓侠盗。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 755790,
+      "name": "Ring of Elysium",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/755790/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/755790/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/755790/header.jpg",
+      "playtimeForever": 326,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-11-22T14:48:13.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "免费开玩",
+        "大型多人在线"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "一款由北极光工作室开发的战术竞技类游戏，在无限法则的世界里，经历一场前所未有的灾难逃脱体验。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 774171,
+      "name": "Muse Dash",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/774171/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/774171/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/774171/header.jpg",
+      "playtimeForever": 13,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-06-16T14:48:00.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "狂拽跑酷和传统音游结合的世界 ★★★ —— 《 Muse Dash 》!!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 775500,
+      "name": "SCARLET NEXUS",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/775500/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/775500/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/775500/header.jpg",
+      "playtimeForever": 281,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-02-13T12:47:29.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "此为以脑部与科技蓬勃发展的世界为舞台，可以置身体验运用自身「念力」与伙伴们的形形色色力量战斗的超脑力动作，以及采用双主角视角描写的扎实故事剧情的「超脑力动作RPG」",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 779640,
+      "name": "妄想症 Deliver Me",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/779640/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/779640/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/779640/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "游戏《妄想症：Deliver Me》是一款音乐主题的青春校园AVG游戏，故事内容根据雨狸的《妄想症Paranoia》小说改编。玩家将扮演高中女生泠珞，体验青春、音乐与校园的缤纷故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 789760,
+      "name": "Dead or School",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/789760/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/789760/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/789760/header.jpg",
+      "playtimeForever": 190,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2019-08-27T16:59:56.000Z",
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "生活在地下的少女久子，为了夺回被尸鬼占据的地面，直奔东京!! 通过各种武器的强化改造和技能树系统的选择，打造属于自己的最强角",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 795630,
+      "name": "Movavi Video Suite 17",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/795630/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/795630/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/795630/header.jpg",
+      "playtimeForever": 630,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-01-23T09:38:24.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动画制作和建模",
+        "音频制作",
+        "设计和插画",
+        "照片编辑",
+        "软件培训",
+        "视频制作"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "使用 Movavi’s 的一系列终极精选应用管理所有媒体文件: 联接和编辑视频、捕获桌面活动、数字化录像带，以及将文件转换为 180 多种不同格式。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 812140,
+      "name": "Assassin's Creed Odyssey",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/812140/header.jpg",
+      "playtimeForever": 7,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-06T17:48:39.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "在这款动作冒险游戏中，扬帆驶向古希腊，改变这个国度的命运。陆海激战，从流浪者蜕变成传奇人物，找出自己过往的秘密。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 814380,
+      "name": "Sekiro™: Shadows Die Twice",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/814380/header.jpg",
+      "playtimeForever": 1310,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-06-07T03:32:52.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "进入由打造了《黑暗之魂》系列的知名开发商FromSoftware倾力制作的全新冒险，用智慧和力量斩开复仇之路。 决死复仇，夺回荣誉，智杀强敌。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 819030,
+      "name": "STEINS;GATE ELITE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/819030/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/819030/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/819030/header.jpg",
+      "playtimeForever": 57,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-12T07:44:56.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "冒渎神明的第12个理论。 ――那是由我们亲手创造的偶然产物。 位在秋叶原小型古怪发明社团「未来工具研究所」，是由主角‧冈部伦太郎这位大学生所一手创立。 其最新发明，偶然地俱备能向过去传送邮件的功能。 但也因此刮起了世界规模等级的阴谋漩涡，混沌的未来就此开幕。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 825630,
+      "name": "STEINS;GATE 0",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/825630/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/825630/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/825630/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "为了改变被注定的命运，造访各个世界线进行干涉，只为了将未来引导至理想的世界。《STEINS;GATE（命运石之门）》带有充满着科幻感的时间悖论与平行世界的世界观，让玩家们能够体验到本作虽看似複杂但却深奥十足的故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 850980,
+      "name": "GUILTY GEAR",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/850980/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/850980/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/850980/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "The origin of the series, the abnormality of the fighting game genre, now returns... HEAVEN or HELL？LET'S Rock！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 860950,
+      "name": "Mark of the Ninja: Remastered",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/860950/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/860950/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/860950/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "在《Mark of the Ninja》中，你会了解到什么是真正的忍者。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 863550,
+      "name": "HITMAN™ 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/863550/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/863550/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/863550/header.jpg",
+      "playtimeForever": 119,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-06T17:17:52.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "环游全球并横跨HITMAN™ 2沙盒世界中的各处异国风地点来追踪你的目标。从阳光普照的街道，到黑暗危险的热带雨林，没人可以从这名世上最具创意的刺客手中逃出，他就是杀手47。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 870780,
+      "name": "Control Ultimate Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/870780/header.jpg",
+      "playtimeForever": 62,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-03-21T16:13:11.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "《CONTROL》赢得超过80项大奖，游戏画面如同精彩的视觉盛宴，踏上节奏紧张刺激的第三人称动作冒险旅程，让你每一秒都无法松懈。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 881020,
+      "name": "Granblue Fantasy: Relink",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/881020/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/881020/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/881020/header.jpg",
+      "playtimeForever": 218,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-01T11:06:44.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "可4人联机！实打实的ARPG！ 大量动作风格独特的游戏角色将登场。玩家可操作各自的角色接连发动攻击，4人联合发动“连锁攻击”“奥义连锁”，华丽地击溃敌人吧！ 本作除构思巧妙的对战及个性化的养成系统以外，还有可根据玩家技术设置的辅助功能，即便是新手玩家也可轻松上手！ 和朋友一起组队，体验冒险与对战吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 883710,
+      "name": "Resident Evil 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/883710/header.jpg",
+      "playtimeForever": 26,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-10T08:33:47.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "一切都凌驾于玩家的想像之上。 一场生化灾难於1998年9月袭击了浣熊市，从残害幸存者的丧尸地狱中生还吧。 无尽的刺激、引人入胜的故事和无法想像的恐怖正在等候你。 见证系列首屈一指的杰作──《Resident Evil 2》的重生吧。 別被这场惨剧吞噬。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 899440,
+      "name": "GOD EATER 3",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/899440/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/899440/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/899440/header.jpg",
+      "playtimeForever": 33,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-02-24T10:18:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "因随时切换打击与射击施展的高速动作、个性鲜明的角色们，以及壮阔的故事而充满魅力的「噬神者」系列最新作，即将带着崭新神机、荒神与进化过的动作登场！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 911400,
+      "name": "Assassin's Creed III Remastered",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/911400/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/911400/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/911400/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "在《刺客信条III》高清重制版的增强画面与改进的游戏机制中再次体验美国独立战争。此外，该版本亦包含《刺客信条：解放》高清重制版和所有独立DLC内容。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 930910,
+      "name": "STEINS;GATE: Linear Bounded Phenogram",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/930910/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/930910/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/930910/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "A story for every lab member. Discover a new side of each STEINS;GATE character and get a glimpse of their inner thoughts through 10 new stories.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 952060,
+      "name": "Resident Evil 3",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/952060/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "不管逃到哪里也会被追至绝路。 浣熊市发生突如其来的生物灾害，更为危险的武器被投入到这个逐渐毁灭的城镇中…… 多重的危机，九死一生的惊险动作和重新构建的逃生剧情，一切超乎你的想象。 你能逃离这片绝望吗？ 同时收录另一款逃生游戏《Resident Evil Resistance》。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 952070,
+      "name": "RESIDENT EVIL RESISTANCE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/952070/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/952070/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/952070/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": null,
+      "shortDescription": "以Resident Evil的世界观描绘的另一款逃生游戏。 1对4的非对称求生对战在此登场！ ‧决不容许逃走 成为进行人体实验的实验员&quot;操纵者&quot;，把企图逃走的牺牲品逼至走投无路。 ‧必须成功逃离 成为被绑架的实验品&quot;幸存者&quot;，躲过残忍的操纵者设下的陷阱。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 958260,
+      "name": "DEAD OR ALIVE Xtreme Venus Vacation",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/958260/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/958260/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/958260/header.jpg",
+      "playtimeForever": 295,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-10-31T16:52:42.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "体育",
+        "免费开玩"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "光荣特库摩的『DEAD OR ALIVE Xtreme Venus Vacation』让玩家扮演「维纳斯群岛」的岛主，协助『DEAD OR ALIVE』系列的女孩们在美丽与强劲的祭典—「维纳斯挑战赛」中获胜，并与女孩们共谱美好回忆。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 970560,
+      "name": "STEINS;GATE: My Darling's Embrace",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/970560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/970560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/970560/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "Fall in love with the lab members all over again in this sweet and slapstick romantic comedy!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 973220,
+      "name": "SiNKR 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/973220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/973220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/973220/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "SiNKR 2是一款极简主义益智游戏，由获奖的SiNKR延伸而来。只有你、鱼钩、冰球，还有各种各样的新奇玩意。关卡主题中的细微差异带来表面相似场景的不同过关方案。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 990080,
+      "name": "Hogwarts Legacy",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "《霍格沃茨之遗》是一款沉浸式开放世界动作角色扮演游戏。这回，你将在魔法世界中扮演“你自己”，亲手书写属于自己的传奇。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 992300,
+      "name": "嗜血印 Bloody Spell",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/992300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/992300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/992300/header.jpg",
+      "playtimeForever": 126,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-10-21T16:26:50.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "《嗜血印》是一款武侠动作类角色扮演游戏，玩法上以核心向战斗为主体，并融合了众多战斗元素及系统与一身。如果你是一名追求热血、勇于挑战极限的玩家，《嗜血印》绝对能激发你的肾上腺素，带给你淋漓尽致的战斗体验。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 993090,
+      "name": "Lossless Scaling",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/993090/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/993090/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/993090/header.jpg",
+      "playtimeForever": 383,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-11-16T17:17:30.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "实用工具"
+      ],
+      "releaseYear": 2018,
+      "shortDescription": "一体化的实用游戏工具，用于帧生成和缩放",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1000010,
+      "name": "Crown Trick",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1000010/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1000010/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1000010/header.jpg",
+      "playtimeForever": 168,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-11-28T06:55:26.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "《不思议的皇冠》是一款策略回合Rogue类RPG游戏。游戏用纯手绘的美术风格开启一段耐玩有趣的奇妙冒险——探索多种风格的地下城，挑战充满危险的敌人与BOSS，经历死亡与成长的轮回，对抗无尽深渊。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1007350,
+      "name": "Mirror Maker",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1007350/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1007350/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1007350/header.jpg",
+      "playtimeForever": 1,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-01-28T17:41:49.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "Steam250公佈的2018最佳遊戲排名第二的《Mirror》現已推出編輯器《Mirror Maker》,由玩傢來創作和分享遊戲內容,可自定義的立繪,背景,音樂等.由你來製作屬於自己的Mirror.",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1046030,
+      "name": "ISLANDERS",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1046030/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1046030/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1046030/header.jpg",
+      "playtimeForever": 175,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-01-16T10:48:54.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "ISLANDERS 是一款在色彩缤纷的岛屿上开发兴建城市的风格策略游戏。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1057090,
+      "name": "Ori and the Will of the Wisps",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1057090/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1057090/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1057090/header.jpg",
+      "playtimeForever": 790,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-08T08:00:39.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "在充满异域风情的广大世界中开启全新旅程，征服强大的敌人，解开极具挑战性的难题，在一次次任务中，揭开奥里的命运。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1086940,
+      "name": "Baldur's Gate 3",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg",
+      "playtimeForever": 8074,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-09-27T13:47:37.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "角色扮演",
+        "策略"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "《博德之门3》是一款以“龙与地下城”世界为背景的、强调故事与队伍冒险体验的角色扮演游戏。你的每一个选择，都会编织出一段关于同伴与背叛、生存与牺牲，以及至上力量诱惑的故事。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1089350,
+      "name": "NBA 2K20",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1089350/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1089350/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1089350/header.jpg",
+      "playtimeForever": 106,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-07-18T11:41:33.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "模拟",
+        "体育"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "注意：NBA 2K20中的所有多人服务器将于12/31/2021关闭。在此之后，需要访问在线服务器的所有游戏功能都将无法使用。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1090630,
+      "name": "Granblue Fantasy: Versus",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1090630/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1090630/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1090630/header.jpg",
+      "playtimeForever": 120,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-07-17T12:50:31.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "《GRANBLUE FANTASY》最新作登陆Steam平台！ 融合格斗对战要素与RPG要素的新时代王道游戏现已登场。 秉承《GRANBLUE FANTASY》一贯的华丽画面与音乐，新老玩家均可轻松上手游戏系统，尽享对战与角色育成的乐趣!",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+      "playtimeForever": 590,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-06-01T19:18:36.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1145350,
+      "name": "Hades II",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145350/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145350/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145350/header.jpg",
+      "playtimeForever": 715,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-09-25T17:33:48.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "在冥界之外奋勇战斗，驾驭黑暗巫术，与时间泰坦一决高下。在这款屡获殊荣的类 Rogue 地城探索游戏的续作中，踏上一场摄人心魄的神话之旅。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1145360,
+      "name": "Hades",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145360/header.jpg",
+      "playtimeForever": 1091,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-02-14T12:24:15.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "挑战死神，在地狱中杀出血路。由 Bastion、Transistor 和 Pyre 原班人马打造的全新地下城 类游 戏，为您带来爽 快 的 自 由 砍 杀 体验",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1150080,
+      "name": "Azur Lane: Crosswave",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150080/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150080/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1150080/header.jpg",
+      "playtimeForever": 752,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-12-08T15:12:13.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "世界各个阵营平日里友好相处，刻苦训练。这时，四大阵营决定共同举办一次「联合大演习」。只有被选中的人才能参加这场空前的活动，众舰摩拳擦掌，斗志昂扬！然而，为什么要突然举行联合演习？幕后的策划者又是谁？",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+      "playtimeForever": 131,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-07-17T13:53:02.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2019,
+      "shortDescription": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1190460,
+      "name": "DEATH STRANDING",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1190460/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1190460/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1190460/header.jpg",
+      "playtimeForever": 105,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-06-16T13:40:42.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "传奇游戏制作人小岛秀夫带来颠覆传统游戏题材的全新体验。 山姆·布里吉斯必须勇敢直面因死亡搁浅而面目全非的世界。 手握残存的希望碎片，踏上征途，逐步重建已分崩离析的世界。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1196590,
+      "name": "Resident Evil Village",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "在《Resident Evil》系列最新游戏中展开令人毛骨悚然的绝命拚搏。 伊森一家的平静生活因克里斯·雷德菲尔德而又陷入混乱之中，他再次身陷无法逃离的梦魇中。 这款系列第8部主要作品由日益成熟的游戏引擎“RE ENGINE”创造，将带来最新生存“动作”恐怖游戏体验。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1203220,
+      "name": "NARAKA: BLADEPOINT",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1203220/header.jpg",
+      "playtimeForever": 102,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-07-16T06:20:38.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "免费开玩"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "风靡全球的中式竞技大作！来这里舞利刃、端火枪，享受远近结合的华丽战斗！驾驭风沙、机甲，化身野兽、大佛，体验风格迥异的英雄能力！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1213300,
+      "name": "Rebellion GODSOUL: Awakening",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1213300/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1213300/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1213300/header.jpg",
+      "playtimeForever": 202,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-06-30T16:50:33.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演",
+        "策略",
+        "抢先体验"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "《叛逆神魂》是个买断制、【轻赛博x魔幻现实】题材，剧情、打牌、恋爱RPG游戏。这一次的青春，不再向现实低头……你将联结执着游戏、绘画等执着兴趣的叛逆少女们，反抗压迫、共度危机与美好。还可抓幻灵美少女、攻略她们（已有40+只），大量动态立绘+CG！🔥让你的DNA燃起来！🔥",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1222680,
+      "name": "Need for Speed™ Heat ",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
+      "playtimeForever": 590,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-03-21T16:37:19.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "体育"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "白天的喧嚣，夜晚的狂欢，尽在《Need for Speed™ Heat》豪华版，这是一款惊险刺激的街头赛车游戏，随着太阳落山，法律的界限也将逐渐模糊。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1233570,
+      "name": "Mirror's Edge™ Catalyst",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233570/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233570/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1233570/header.jpg",
+      "playtimeForever": 331,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-03-31T13:41:03.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "此游戏的在线功能已终止。 《镜之边缘：Catalyst》通过流畅的第一人称动作达到了动作冒险游戏的新高度，让玩家沉浸在 Faith 的故事中，为自由而战。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1237970,
+      "name": "Titanfall® 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1237970/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "跃升起始包内含所有数字豪华版内容，让您快速升级和解锁物品，还有 R-201 卡宾枪的地下定制武器皮肤。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1245620,
+      "name": "ELDEN RING",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg",
+      "playtimeForever": 9962,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-06-01T19:21:15.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "艾尔登法环是以正统黑暗奇幻世界为舞台的动作RPG游戏。 走进辽阔的场景与地下迷宫探索未知，挑战困难重重的险境，享受克服困境时的成就感吧。 不仅如此，登场角色之间的利害关系谱成的群像剧，更是不容错过。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1277930,
+      "name": "Riddle Joker",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1277930/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1277930/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1277930/header.jpg",
+      "playtimeForever": 132,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-08-03T17:04:57.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "休闲"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "《RIDDLE JOKER》是日本美少女游戏品牌Yuzusoft于2018年推出的超能力·恋爱题材作品。本作发售后在美少女游戏大赏中囊括了综合、图像、音乐、剧本、影片、角色等诸多奖项。本作由泽泽砂羽、楠原结衣、西园纯夏与遥空组成豪华阵容为女主角献声。并由人气歌姬桥本美雪与佐咲纱花联袂献唱主题曲。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1282940,
+      "name": "DesktopMMD",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282940/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282940/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1282940/header.jpg",
+      "playtimeForever": 310,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-08-07T16:29:34.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1325200,
+      "name": "Nioh 2 – The Complete Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1325200/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1325200/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1325200/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "本作是一款以恶贼嚣张跋扈、妖怪四处作乱的战国时代为舞台展开的黑暗战国动作角色扮演游戏。 加入全新的战斗方式“妖怪化”、外形邪恶丑陋的各路妖怪以及 由妖怪产生的“常暗”世界等众多新要素，使游玩的体验和成就感达到前所未有的高度。 敬请享受完全进化的“战国受死游戏”。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1329410,
+      "name": "雀魂麻将(MahjongSoul)",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1329410/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1329410/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1329410/header.jpg",
+      "playtimeForever": 4241,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-05-26T16:08:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "策略",
+        "免费开玩"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "随时随地，轻松麻将！ 精美和风立直麻将游戏——《雀魂麻将》国际中文服Steam版现已正式上线！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1371980,
+      "name": "No Rest for the Wicked",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1371980/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1371980/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1371980/header.jpg",
+      "playtimeForever": 128,
+      "playtime2Weeks": 128,
+      "lastPlayed": "2026-12-05T12:01:13.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "抢先体验"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "由曾打造《精灵与森林》与《精灵与萤火意志》的获奖工作室 Moon Studios 倾力呈现，《恶意不息》是一款风格独特、直击感官的动作角色扮演游戏。游戏设定于一个精心构建的世界中，带来硬核的类魂战斗体验。支持最多四人合作游玩。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1382330,
+      "name": "Persona 5 Strikers",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1382330/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1382330/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1382330/header.jpg",
+      "playtimeForever": 113,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-02-24T11:26:43.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "反击的时刻到了! 成为心之怪盗团，直面潜藏在日本中的邪恶。本应是与伙伴们快乐的夏季旅行，却与扭曲的现实一同发生剧变……揭露真相，夺回在事件中心的人们被囚禁的心灵！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1388880,
+      "name": "Doki Doki Literature Club Plus!",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388880/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388880/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1388880/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "欢迎加入文学部！在这个广受好评的心理恐怖故事之中，为暗恋对象写诗，尽情体验校园浪漫的恐怖之处吧。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1406990,
+      "name": "NEKOPARA Vol. 4",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1406990/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1406990/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1406990/header.jpg",
+      "playtimeForever": 38,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2020-12-05T18:27:49.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "水无月嘉祥经营的蛋糕店&quot;La Soleil&quot;尽管大受好评，他的父亲却仍然不认可他的努力。嘉祥跟所有猫娘情人一起来到温泉度假，期间他决定去法国跟师傅求教。意想不到的是时雨也跟他同行！？然后他们在法国遇到了一只猫娘…。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1422450,
+      "name": "Deadlock",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1422450/header.jpg",
+      "playtimeForever": 20,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-10-11T15:24:08.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": null,
+      "shortDescription": "《异锁》是一款处于开发早期阶段的多人游戏。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1436700,
+      "name": "Trine 5: A Clockwork Conspiracy",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1436700/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1436700/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1436700/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "《三位一体》系列精彩回归，开启最宏大的冒险！在系列游戏的第五部中，灵魂同体的三位英雄将对抗最残忍奸诈的敌人，粉碎他们控制王国的野心。时间紧迫，快来拯救世界吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1446780,
+      "name": "MONSTER HUNTER RISE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/header.jpg",
+      "playtimeForever": 194,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-03-21T13:29:58.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "蓬勃跃动的狩猎本能！ 为狩猎掀起全新风潮、无拘无束尽情跃动的动作；可随心所欲四下驰骋的全新原野；以及能带来未知的兴奋与惊喜的全新怪物。 前所未有的狩猎体验正在《MONSTER HUNTER RISE》中等候各位猎人的到来！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1449560,
+      "name": "Metro Exodus Enhanced Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1449560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1449560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1449560/header.jpg",
+      "playtimeForever": 54,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-05T18:06:59.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作"
+      ],
+      "releaseYear": 2020,
+      "shortDescription": "逃出支离破碎的莫斯科地铁废墟，在后启示录的俄罗斯荒野中，踏上横跨大陆的史诗之旅。探索广袤无际的关卡，沉浸在沙盒式生存体验中，在有史以来最精彩的地铁系列故事中历经长达一年的宏大冒险。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1462040,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1462040/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1462040/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1462040/header.jpg",
+      "playtimeForever": 240,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-07-07T16:48:09.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "身背毁灭剑的前神罗战士克劳德踏入魔晄都市米德加。 运用最先进技术制作的画面、融合战略性与直觉式动作操作的战斗系统—— 不朽名作《FINAL FANTASY VII》的世界重生为“全新故事”。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1468810,
+      "name": "鬼谷八荒 Tale of Immortal",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1468810/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1468810/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1468810/header.jpg",
+      "playtimeForever": 2550,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-03-12T15:41:59.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "《鬼谷八荒》是一款开放世界的沙盒修仙游戏。结合了修仙体系与山海经文化背景，体验从凡人一步步修行成长为强者的过程，与山海经中各种妖、兽战斗。你是否能坚守本心，与困难做斗争；慎做抉择，把握自己的命运。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1568590,
+      "name": "Goose Goose Duck",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1568590/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1568590/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1568590/header.jpg",
+      "playtimeForever": 116,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-12-24T08:05:22.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "休闲",
+        "独立",
+        "大型多人在线",
+        "策略",
+        "免费开玩"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "Goose Goose Duck 是一款最多支持16名玩家的社交推理游戏。玩家被分成不同的小组，每个小组都有各自的目标。完成团队的目标即可获胜！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1604030,
+      "name": "V Rising",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1604030/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1604030/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1604030/header.jpg",
+      "playtimeForever": 2797,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-06-01T09:50:19.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "作为一只吸血鬼醒来。在附近的定居点狩猎鲜血，恢复力量。避开致命阳光的炙烤。建设您的城堡，在这个充满谜团，不断变化的开放世界里蓬勃发展。在线上寻觅友军，征服生者的土地。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1623730,
+      "name": "Palworld",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1623730/header.jpg",
+      "playtimeForever": 7186,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-10-01T12:22:24.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "在广阔的世界中收集神奇的生物“帕鲁”，派他们进行战斗、建造、做农活，工业生产等，这是一款支持多人游戏模式的全新开放世界生存制作游戏。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1687950,
+      "name": "Persona 5 Royal",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1687950/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1687950/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1687950/header.jpg",
+      "playtimeForever": 2104,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-26T15:08:36.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "角色扮演"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "夺取吧，用那个意志。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1712840,
+      "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1712840/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1712840/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1712840/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "快到《小缇娜强袭龙堡：奇幻之地大冒险》里来狠揍骷髅、击倒恶龙、死斗巨像！体验这款口碑极佳的2013剧情DLC，畅享满满奇幻和乐趣，以及无数魔法战利品！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1787820,
+      "name": "Mirror Party",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1787820/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1787820/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1787820/header.jpg",
+      "playtimeForever": 130,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2021-12-17T14:08:41.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "releaseYear": 2021,
+      "shortDescription": "这是一款多人联机的迷你游戏合集。选择“Mirror”系列的美少女，在各种经典玩法中一起享受聚会的乐趣吧！通过扭蛋系统还可以获得超过300件设定集原画/Cosplay写真/视频/音乐OST/人声曲片段等特别奖励~（正式版将拥有1000+件物品）",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1832640,
+      "name": "Mirror 2: Project X",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1832640/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1832640/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1832640/header.jpg",
+      "playtimeForever": 844,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2023-01-19T11:31:08.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演",
+        "抢先体验"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "这是一款基于UE4引擎打造的卡通渲染风格剧情×三消游戏。在游戏中，你将跟随着角色们前往一个个平行宇宙，你所做出的每个选择都将影响游戏的结局。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1850570,
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1850570/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1850570/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1850570/header.jpg",
+      "playtimeForever": 2,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-04-06T17:20:45.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "知名游戏制作人小岛秀夫为大家带来了一种颠覆传统的体验，现在这种体验在此导演剪辑版的最终版本中加以扩展。玩家将扮演山姆·布里奇斯（Sam Bridges），你的任务就是将这残破的美国中最后的幸存者们联合起来，为人类带来希望。你能一步一步地将这破碎的世界重新连接起来吗？",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1856540,
+      "name": "Mirror News Center",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1856540/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1856540/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1856540/header.jpg",
+      "playtimeForever": 125,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2022-02-08T08:02:26.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "实用工具",
+        "网络出版",
+        "游戏开发"
+      ],
+      "releaseYear": 2022,
+      "shortDescription": "此应用程序为免费app，旨在为能让无法正常登陆Steam社区的玩家也可以参加活动，以及查看Mirror系列相关的所有信息，",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1902690,
+      "name": "Fate/Samurai Remnant",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902690/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902690/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1902690/header.jpg",
+      "playtimeForever": 179,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-30T15:23:16.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "“───你的愿望，由我来斩断。 ”江户的圣杯战争，就此开幕。TYPE-MOON × 光荣特库摩联袂献上“Fate”完全新作动作RPG",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 1983970,
+      "name": "Affogato",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1983970/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/1983970/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1983970/header.jpg",
+      "playtimeForever": 143,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-11-15T15:14:28.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "这是一款将RPG与“反塔防”玩法结合的游戏。 在游戏中，你将扮演一名魔女“阿芙佳朵”，在陌生的城市中经营自己的咖啡店，结识各色各样的顾客，倾听他们的故事，进入他们的内心世界，破解恶魔的诡计，经历平凡又魔幻的都市日常。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2050650,
+      "name": "Resident Evil 4",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "成功逃脱并战胜死亡的快感。 前所未有的生化灾难“浣熊市事件”六年后...... 成为特务的里昂·斯科特·肯尼迪被派去营救被绑架的总统千金。 里昂踏进被“疯狂”支配之地，他的结局会是…… 一场生与死、恐怖与感情瞬间交错的严酷营救剧即将揭开帷幕。 透过直观的操作和最新的画面，以及再构成的故事重生为全新的生存恐怖体验。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2052410,
+      "name": "WITCH ON THE HOLY NIGHT",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2052410/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2052410/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2052410/header.jpg",
+      "playtimeForever": 48,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-05-12T16:40:40.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "以绚烂的色彩、丰富的音声编织而成的TYPE-MOON正统视觉小说。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2143680,
+      "name": "Noctuary",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2143680/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2143680/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2143680/header.jpg",
+      "playtimeForever": 30,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-09-25T17:57:06.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "年轻的光使女孩此夜与绚夜，在明媚又梦幻的无夜原四处冒险。 这一切只为了——再次成为令人信赖的游园者？！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2149010,
+      "name": "Little Nightmares Enhanced Edition",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2149010/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2149010/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2149010/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "在60 FPS、4K分辨率的惊艳表现之下，再次跃入黑暗又怪诞的《小小梦魇》。 贪颚号──那是一艘巨大的船只，里头有很多可怕又扭曲的大人盘据其中，而你将化为小六，一名被困在船里的小孩子。 那些儿时梦魇即将重现眼前，做好潜行、躲藏的准备，从贪颚号逃出生天吧。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2161700,
+      "name": "Persona 3 Reload",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2161700/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2161700/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2161700/header.jpg",
+      "playtimeForever": 169,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-10-19T14:59:45.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "角色扮演",
+        "策略"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "《女神异闻录３》整装换新，登陆现行最新游戏平台！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2273430,
+      "name": "BlazBlue Entropy Effect",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2273430/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2273430/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2273430/header.jpg",
+      "playtimeForever": 126,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-09-25T15:11:54.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "超华丽动作战斗，极致畅爽连招！ 超多角色、超百种招式！这款独树一帜的动作Rogue游戏将带给你酣畅淋漓的超预期体验。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2277560,
+      "name": "WUCHANG: Fallen Feathers",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2277560/header.jpg",
+      "playtimeForever": 730,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-09-26T11:20:58.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "明末：渊虚之羽是一款类魂动作角色扮演游戏，故事发生在巴蜀之地，此时正值黑暗动荡的明末，战事四起，一场神秘的疫病催生了妖怪一般的生物……",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2358720,
+      "name": "Black Myth: Wukong",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2358720/header.jpg",
+      "playtimeForever": 3885,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-08-28T11:07:15.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "《黑神话：悟空》是一款以中国神话为背景的动作角色扮演游戏。你将扮演一位“天命人”，为了探寻昔日传说的真相，踏上一条充满危险与惊奇的西游之路。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2396980,
+      "name": "Fate/stay night REMASTERED",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2396980/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2396980/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2396980/header.jpg",
+      "playtimeForever": 5,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-08-09T16:11:11.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "作为Fate系列启航之作的“经典”，将与您再度相会。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2399220,
+      "name": "NUKITASHI",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2399220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2399220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2399220/header.jpg",
+      "playtimeForever": 1938,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-09-12T17:11:52.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2023,
+      "shortDescription": "萌系游戏大赏2018剧本赏金赏！由Qruppo社所推出的一款逃亡？冒险类型的游戏！ 故事藉由架空的世界阐述了现代的社会议题，搭配无厘头的搞笑桥段以及王道的热血战斗，结合燃、泣、剧情三种元素。 游玩过的玩家好评不断，逐渐建立起口碑。 普通的冒险游戏？不不，它可是个脑洞大开的杰出作品。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2593370,
+      "name": "The Hungry Lamb: Traveling in the Late Ming Dynasty",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2593370/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2593370/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2593370/header.jpg",
+      "playtimeForever": 69,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2024-05-05T15:01:24.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "明末旅行题材文字冒险游戏——玩家将扮演一名盗匪，运送四名女孩从华州城至洛阳城，并在途中查明真相、做出选择。 该游戏会涉及“复仇、刺杀、饥荒、拐卖、人食人”等黑暗元素，但期望给人一种正向的情绪和力量。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2614070,
+      "name": "NUKITASHI 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2614070/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2614070/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2614070/header.jpg",
+      "playtimeForever": 158,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-03-30T14:39:52.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "休闲"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "主角橘淳之介拯救了青蓝岛，催生出新的条例。 在经历那场“战役”之后，他以“钢铁六人”其中一员的身分，成为了岛上的英雄。 他一边怀念着那场激烈的战斗，一边与NLNS的同伴们过着平稳的生活。 因为赢得了真正的共存，这样的日子将一直持续下去。 ──他本来是这么相信的。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2849960,
+      "name": "Revue Starlight El Dorado",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2849960/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2849960/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2849960/header.jpg",
+      "playtimeForever": 68,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-10-19T13:29:40.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险"
+      ],
+      "releaseYear": 2024,
+      "shortDescription": "少女歌剧 Revue Starlight的首个主机游戏",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 2868840,
+      "name": "Slay the Spire 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2868840/header.jpg",
+      "playtimeForever": 1636,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-10-03T10:16:02.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "策略",
+        "抢先体验"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "标志性Rogue-like卡牌构筑游戏回归啦！在《杀戮尖塔2》中创建独特的卡组，遭遇各种奇异的生物，发掘含有无尽力量的遗物吧！",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3065170,
+      "name": "Monster Hunter Wilds: Ascendance Beta test",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065170/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065170/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3065170/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [],
+      "releaseYear": null,
+      "shortDescription": "",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3094010,
+      "name": "HENPRI",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3094010/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3094010/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3094010/header.jpg",
+      "playtimeForever": 1239,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-06-22T17:53:33.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "冒险",
+        "休闲"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "主角柊一郎因为表达自我而被逮捕入狱，在由暴力主宰的制度下，他会选择抵抗还是服从？或者，尝试寻找内心的安宁与幸福。答案将在这部NUKITASHI制作团队出品的视觉小说中揭晓。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3167020,
+      "name": "Escape From Duckov",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3167020/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3167020/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3167020/header.jpg",
+      "playtimeForever": 640,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2025-11-10T18:56:07.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "《逃离鸭科夫》是一款鸭子题材PVE俯视角撤离射击游戏。你要在鸭科夫的世界里搜寻物资，建造藏身处，升级装备，从一无所有到做大做强；面对虎视眈眈的敌鸭，想方设法生存下去——或者逃离。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/header.jpg",
+      "playtimeForever": 0,
+      "playtime2Weeks": 0,
+      "lastPlayed": null,
+      "platforms": {
+        "windows": false,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "体验娱乐业轰动一时的 Grand Theft Auto V 和 Grand Theft Auto 在线模式：现已更新换代，拥有震撼的视觉效果、更快的加载速度、3D 音效及更多内容，另有为 GTA 在线模式玩家提供的独家内容。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 3489700,
+      "name": "Stellar Blade™",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/3489700/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/3489700/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3489700/header.jpg",
+      "playtimeForever": 1694,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-02-13T14:04:14.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2025,
+      "shortDescription": "在后末日动作冒险游戏《剑星》中拯救濒临灭绝的人类。揭开地球衰败之谜，体验激烈战斗与曲折剧情。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 4115450,
+      "name": "Phantom Blade Zero",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/header.jpg",
+      "playtimeForever": 1717,
+      "playtime2Weeks": 176,
+      "lastPlayed": "2026-11-28T12:34:35.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "角色扮演"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "由灵游坊自主研发及发行，虚幻5引擎打造的暗黑武侠动作冒险游戏。 你将化身心脏遭受重创的剑客，在仅余六十六天的生命里，逃亡于刀光剑影和腥风血雨之间，并粉碎一桩笼罩在整个武林上方的惊天阴谋。在失序末法的武林中以身证道，以命寻心。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 4348910,
+      "name": "Probably Stolen",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/4348910/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/4348910/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/4348910/header.jpg",
+      "playtimeForever": 1749,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-11-15T15:12:01.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "《深空当铺：可能是偷的》是一款设定在反乌托邦空间站内的赛博朋克店铺经营模拟游戏。制造、交易并走私来路不明的货物，在各方派系势力间周旋；看看为了维持生计，你愿意突破多少底线。在不断上涨的租金将你逼入走投无路的绝境之前，赚取足够的利润来彻底买下这间店铺。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 4466620,
+      "name": "SiNiSistar 2",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/4466620/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/4466620/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/4466620/header.jpg",
+      "playtimeForever": 460,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-08-08T11:42:46.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "化身退魔修女，踏足正在灭亡的异世界。以精致的像素画绘制而成的末日般的世界。恶心恐怖地蠕动着的异形怪物。然后是无数次阻挡住主角的强大boss——描绘抵抗着破灭与绝望，祓除污秽的修女的冒险的暗黑动作RPG。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    },
+    {
+      "appid": 4570720,
+      "name": "DragonSword : Awakening",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/4570720/library_600x900.jpg",
+      "capsule": "https://cdn.cloudflare.steamstatic.com/steam/apps/4570720/capsule_sm_120.jpg",
+      "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/4570720/header.jpg",
+      "playtimeForever": 455,
+      "playtime2Weeks": 0,
+      "lastPlayed": "2026-09-23T13:43:24.000Z",
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false,
+        "deck": false
+      },
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "releaseYear": 2026,
+      "shortDescription": "踏入由虚幻引擎5打造的动画风格开放世界，探索奥尔比斯大陆！集结个性鲜明的伙伴，以状态异常触发华丽的接力连携，共同迎战沉寂60年后再度复苏的巨龙，踏上拯救世界的壮阔旅程。",
+      "ownedAt": "2026-12-06T11:52:22.008Z"
+    }
+  ]
+}

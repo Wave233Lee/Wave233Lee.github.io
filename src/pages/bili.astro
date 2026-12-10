@@ -1,0 +1,13 @@
+---
+import BiliBoardApp from "@components/bili/BiliBoardApp.astro";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+---
+
+<MainGridLayout
+	title="B站看板"
+	description="B 站关注的观看时长看板：扫码登录后拉取关注列表与累计观看时长，凭据只存在本机浏览器。"
+	fullWidth
+>
+	<link slot="head" rel="stylesheet" href="/bili/styles.css" />
+	<BiliBoardApp />
+</MainGridLayout>

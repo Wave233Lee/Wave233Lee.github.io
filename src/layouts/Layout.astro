@@ -374,6 +374,28 @@ function init() {
 /* Load settings when entering the site */
 init();
 
+/*
+ * 入场动画只播一次。
+ *
+ * .onload-animation 依赖 CSS animation（fade-in-up）实现淡入，动画结束后会一直保持 opacity:1。
+ * 但站内跳转（swup）过程中文档高度会发生明显变化（长页面换成短页面），
+ * Chrome 在这种布局突变下会取消并重建正在生效的 CSS animation，
+ * 于是头部导航栏、侧栏、页脚会重新播一遍淡入 —— 看起来就像“刷新了一下”。
+ * 这里在动画真正结束（animationend）后就把 onload-animation 类摘掉：
+ * 元素回到本来的 opacity:1（画面无变化），同时也不再有动画可以被重启。
+ */
+document.addEventListener(
+	"animationend",
+	(event) => {
+		const target = event.target;
+		if (!(target instanceof HTMLElement)) return;
+		if (event.animationName !== "fade-in-up") return;
+		if (!target.classList.contains("onload-animation")) return;
+		target.classList.remove("onload-animation");
+	},
+	true,
+);
+
 const setup = () => {
 	// TODO: temp solution to change the height of the banner
 /*
