@@ -1,4 +1,5 @@
 ---
+
 title: 国际时区转换
 published: 2024-03-25
 description: "海外部署服务前后端交互时区转换"
@@ -11,13 +12,20 @@ draft: false
 ## 1，概述
 
 ### 1.1，需求场景
+
 海外部署服务，用户界面展示当地时间，后端及数据库采用北京时间GMT+8时区，前端采用浏览器定位当地时区，前后端交互时需对时间进行时区转换。
+
 ### 1.2，实现原理
+
 前端增加请求头 ISrmTimeZone，传入当前浏览器获取时区；
 后端自定义消息转换器 HttpMessageConverter，修改 Jackson 序列化配置，根据请求头 ISrmTimeZone 设置时区。
+
 ## 2，代码实现
+
 ### 2.1，自定义 HttpMessageConverter
+
 继承 MappingJackson2HttpMessageConverter，原逻辑基础上修改 objectMapper 部分，从请求头/响应头上获取 ISrmTimeZone 设置时区。
+
 ```java
 package com.midea.srm.core.timezone;
 
@@ -201,7 +209,9 @@ public class TimeZoneMessageConverter extends MappingJackson2HttpMessageConverte
 }
 ```
 ### 2.2，自定义 ResponseBodyAdvice
+
 为兼容 mcomponent 的 JsonResponseBodyAdvice，仅修改 supports 方法以适配自定义 MessageConverter。
+
 ```java
 //
 // Source code recreated from a .class file by IntelliJ IDEA
@@ -311,8 +321,10 @@ public class TJsonResponseBodyAdvice implements ResponseBodyAdvice<Object> {
 
 ```
 ### 2.3，替换 MappingJackson2HttpMessageConverter
+
 使用自定义 MessageConverter 替换掉项目原来默认处理 json 类型报文的 MappingJackson2HttpMessageConverter。
 若不确定项目默认消息转换器可在此方法下断点判断：
+
 ```java
 org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport#addDefaultHttpMessageConverters
 ```
@@ -348,8 +360,10 @@ public class WebMvcConfig implements WebMvcConfigurer {
 
 ```
 ### 2.4，响应头设置 ISrmTimeZone & 特殊传参处理
+
 使用 AOP 拦截需要进行时区转换的接口，将请求头 ISrmTimeZone 设置到响应头中以供自定义 messageConverter 获取时区。
 修改 objectMapper 时区仅适用于 Java 对象传参，若使用形如 Map<String, String>的方式传参则无法获取到 Date 类型而无法转换时区，因此可在 AOP 内酌情判断并手动转换时区。
+
 ```java
 package com.midea.srm.core.timezone;
 
