@@ -9,5 +9,8 @@ import MainGridLayout from "@layouts/MainGridLayout.astro";
 	fullWidth
 >
 	<link slot="head" rel="stylesheet" href="/bili/styles.css" />
+	<!-- B 站图床（i0/i1/i2.hdslb.com）有 Referer 防盗链：非 bilibili 域名的 Referer 一律 403。
+	     本页要显示 UP 主头像，必须关掉 Referer，否则浏览器发出去的是 blog.wavelee.top → 头像全空。 -->
+	<meta slot="head" name="referrer" content="no-referrer" />
 	<BiliBoardApp />
 </MainGridLayout>

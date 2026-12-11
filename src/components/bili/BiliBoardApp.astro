@@ -17,7 +17,7 @@
 				<button class="btn sm" id="btnRefresh" style="display:none">刷新数据</button>
 				<button class="btn sm" id="btnRelogin" style="display:none">重新登录</button>
 				<span class="userchip" id="userchip" style="display:none">
-					<img id="userface" alt="" />
+					<img id="userface" alt="" referrerpolicy="no-referrer" />
 					<span id="username"></span>
 				</span>
 			</div>
@@ -131,5 +131,6 @@
 	</div>
 </div>
 
-<script is:inline src="/bili/qrcode.js"></script>
-<script is:inline src="/bili/app.js"></script>
+<!-- 版本串：避免 CDN / 浏览器缓存旧脚本（与 /gamelog/app.js 一致） -->
+<script is:inline src="/bili/qrcode.js?v=20261211b"></script>
+<script is:inline src="/bili/app.js?v=20261211b"></script>
