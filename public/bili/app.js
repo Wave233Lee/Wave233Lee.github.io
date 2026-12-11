@@ -314,7 +314,7 @@
         '" data-mt="'+(r.mtime||0)+'" data-ok="'+(r.ok?1:0)+'" data-color="'+esc(r.medal_color)+'">'+
         '<td class="rank">0</td>'+
         '<td class="who"><a href="https://space.bilibili.com/'+r.mid+'" target="_blank" rel="noopener">'+
-        '<img class="face" src="'+esc(r.face)+'" loading="lazy" decoding="async" onerror="this.style.visibility=\'hidden\'" />'+
+        '<img class="face" src="'+esc(r.face)+'" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.style.visibility=\'hidden\'" />'+
         '<div class="names"><div class="uname">'+live+' <span class="nm">'+esc(r.uname)+'</span> '+medal+'</div>'+
         '<div class="sign">'+esc((r.sign||'').slice(0,64))+'</div></div></a></td>'+
         '<td class="bar"><div class="track"><div class="fill"></div></div></td>'+
