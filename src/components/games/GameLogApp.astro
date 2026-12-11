@@ -146,7 +146,7 @@
 			<div class="section-head">
 				<div>
 					<h2>接入 Steam 数据</h2>
-					<p class="muted">站内已内置一份游戏库快照（首次打开会自动载入）；想更新时用下面任一方式刷新。API Key 只保存在你自己的浏览器或本机脚本里，不会写入站点文件。</p>
+					<p class="muted">站内已内置一份游戏库快照（首次打开会自动载入）；想更新时用下面任一方式刷新。方式 A 只需要你本人的 Steam 个人资料页网址，不用填写任何 Key；凭据不会写进站点文件。</p>
 				</div>
 			</div>
 
@@ -154,27 +154,17 @@
 				<!-- 方式 A -->
 				<article class="panel" id="panelBrowser">
 					<header class="panel-head">
-						<span class="panel-tag">方式 A</span>
-						<h3>浏览器直连</h3>
+						<span class="panel-tag">方式 A · 推荐</span>
+						<h3>填主页链接同步</h3>
 					</header>
-					<p class="panel-desc">在本页填入 SteamID64 与 API Key，直接拉取你的游戏库。Steam 接口对第三方域名不做跨域放行，若被浏览器拦截请改用方式 B。</p>
+					<p class="panel-desc">在 Steam 个人资料页复制网址，粘到下面点「同步游戏库」即可拉取你的全部游戏。页面不需要填写任何 Key，同步服务凭据由服务端保管。</p>
 					<div class="field">
-						<span>SteamID64</span>
-						<input type="text" id="inSteamId" inputmode="numeric" placeholder="76561198000000000" autocomplete="off" />
-						<small class="hint">在 Steam 个人资料页网址 <code>steamcommunity.com/profiles/7656…</code> 中可见；也可用自定义网址配合下方脚本解析。</small>
+						<span>Steam 个人资料链接</span>
+						<input type="text" id="inSteamProfile" placeholder="https://steamcommunity.com/profiles/76561198000000000" autocomplete="off" />
+						<small class="hint">两种形式都支持：<code>steamcommunity.com/profiles/7656…</code> 与自定义短链 <code>steamcommunity.com/id/你的短链</code>。同步后游戏时长与最近游玩时间会一并更新。</small>
 					</div>
-					<div class="field">
-						<span>Steam Web API Key</span>
-						<input type="password" id="inApiKey" placeholder="仅保存在本机浏览器" autocomplete="off" />
-						<small class="hint">在 <a href="https://steamcommunity.com/dev/apikey" target="_blank" rel="noopener">steamcommunity.com/dev/apikey</a> 申请，只保存在本机，不会上传到服务器。</small>
-					</div>
-					<label class="check">
-						<input type="checkbox" id="inRemember" />
-						<span>记住 Key（保存在浏览器本地）</span>
-					</label>
 					<div class="panel-actions">
-						<button class="btn btn-primary" id="btnConnectSteam">测试连接并导入</button>
-						<button class="btn btn-ghost" id="btnProbeCors">检测跨域可用性</button>
+						<button class="btn btn-primary" id="btnConnectSteam">同步游戏库</button>
 					</div>
 					<p class="panel-status" id="browserStatus"></p>
 				</article>
@@ -182,7 +172,7 @@
 				<!-- 方式 B -->
 				<article class="panel">
 					<header class="panel-head">
-						<span class="panel-tag">方式 B · 推荐</span>
+						<span class="panel-tag">方式 B</span>
 						<h3>本地脚本拉取</h3>
 					</header>
 					<p class="panel-desc">在你的电脑上运行仓库里的 <code>scripts/fetch-steam.mjs</code>，生成 <code>steam-library.json</code>，再回到本页导入。Key 不离开本机，也不受跨域限制。</p>
@@ -274,4 +264,4 @@ node scripts/fetch-steam.mjs --steamid 76561198000000000 --out public/data/steam
 
 </div>
 
-<script is:inline src="/gamelog/app.js"></script>
+<script is:inline src="/gamelog/app.js?v=20261211a"></script>

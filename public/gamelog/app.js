@@ -13,6 +13,8 @@
   /* 多个图片 CDN 依次回退：Steam 的边缘节点在部分地区会抽风，单一 host 不可靠 */
   var CDN_HOSTS = ['cdn.steamstatic.com', 'cdn.cloudflare.steamstatic.com', 'cdn.akamai.steamstatic.com'];
   var IMG_LOAD_TIMEOUT = 7000;
+  /* Steam 同步接口：页面只提交个人资料链接，凭据由服务端保管，浏览器端不出现任何 Key */
+  var STEAM_SYNC_URL = 'https://steam.wavelee.top/api/library';
 
   var STATUS = {
     backlog: { label: '想玩', color: '#8b97ad' },
@@ -135,11 +137,13 @@
    * 状态与存储
    * ------------------------------------------------------- */
   var state = loadState();
+  /* 旧版本遗留的本地 Steam Key 需要在初始化时从存储里抹掉 */
+  var PURGED_KEY = false;
 
   function defaultState() {
     return {
       version: 1,
-      settings: { steamId: '', apiKey: '', theme: 'dark' },
+      settings: { steamId: '', steamProfile: '', theme: 'dark' },
       games: [],
       logs: [],
       meta: { lastImport: null }
@@ -152,6 +156,11 @@
       var data = JSON.parse(raw);
       var base = defaultState();
       base.settings = Object.assign(base.settings, data.settings || {});
+      /* 早期版本把 Steam API Key 存在浏览器本地，这里清掉，避免旧凭据继续留在本机 */
+      if (base.settings.apiKey) {
+        delete base.settings.apiKey;
+        PURGED_KEY = true;
+      }
       base.games = Array.isArray(data.games) ? data.games : [];
       base.logs = Array.isArray(data.logs) ? data.logs : [];
       base.meta = Object.assign(base.meta, data.meta || {});
@@ -635,9 +644,7 @@
    * Steam 接入
    * ------------------------------------------------------- */
   function renderSteamPanel() {
-    $('#inSteamId').value = state.settings.steamId || '';
-    $('#inApiKey').value = state.settings.apiKey || '';
-    $('#inRemember').checked = !!state.settings.apiKey;
+    $('#inSteamProfile').value = state.settings.steamProfile || '';
 
     var li = state.meta.lastImport;
     if (!li) { $('#importLogPanel').hidden = true; return; }
@@ -656,55 +663,54 @@
     el.textContent = msg || '';
   }
 
-  async function probeCors() {
-    setStatus('正在检测跨域可用性…');
-    try {
-      var res = await fetch('https://api.steampowered.com/ISteamNews/GetNewsForApp/v0002/?appid=440&count=1&maxlength=1&format=json');
-      setStatus('跨域可用：Steam 接口允许本页面直接读取。', 'ok');
-      return true;
-    } catch (e) {
-      setStatus('跨域被拦截：Steam 接口不向第三方域名开放 CORS，浏览器无法直连。请改用「方式 B：本地脚本拉取」。', 'warn');
-      return false;
-    }
-  }
+  /* 同步接口的错误码 → 面向用户的中文提示（不暴露任何内部实现细节） */
+  var STEAM_ERRORS = {
+    missing_profile: '请填写 Steam 个人资料链接。',
+    invalid_profile: '无法识别这个链接，请从 Steam 个人资料页复制完整网址再试。',
+    vanity_not_found: '没有找到这个 Steam 个人资料链接对应的账号。',
+    no_visible_games: '这个账号的游戏详情没有公开，或账号里还没有游戏。可在 Steam「设置 → 隐私 → 游戏详情」里改为公开后重试。',
+    service_unavailable: '同步服务暂时不可用，请稍后再试；也可以改用下方「本地脚本拉取」。',
+    upstream_error: '读取 Steam 数据失败，请稍后再试；也可以改用下方「本地脚本拉取」。'
+  };
 
   async function connectSteam() {
-    var steamId = $('#inSteamId').value.trim();
-    var key = $('#inApiKey').value.trim();
-    if (!steamId) { setStatus('请先填写 SteamID64。', 'err'); return; }
-    if (!key) { setStatus('请先填写 Steam Web API Key。', 'err'); return; }
-    if (!/^\d{17}$/.test(steamId)) { setStatus('SteamID64 应为 17 位数字。', 'err'); return; }
+    var profile = $('#inSteamProfile').value.trim();
+    if (!profile) { setStatus('请先填写 Steam 个人资料链接。', 'err'); return; }
 
-    var url = 'https://api.steampowered.com/IPlayerService/GetOwnedGames/v1/?key=' + encodeURIComponent(key) +
-      '&steamid=' + encodeURIComponent(steamId) +
-      '&include_appinfo=true&include_played_free_games=true&format=json';
+    var sep = STEAM_SYNC_URL.indexOf('?') >= 0 ? '&' : '?';
+    var url = STEAM_SYNC_URL + sep + 'profile=' + encodeURIComponent(profile);
 
-    setStatus('正在连接 Steam…');
+    setStatus('正在同步 Steam 游戏库…');
     $('#btnConnectSteam').disabled = true;
     try {
-      var res = await fetch(url);
-      if (res.status === 403) throw new Error('API Key 无效或未通过 Steam 审核。');
-      if (!res.ok) throw new Error('Steam 返回 HTTP ' + res.status + '。');
-      var data = await res.json();
-      var games = data && data.response && data.response.games;
-      if (!games || !games.length) {
-        throw new Error('没有返回任何游戏：请确认 Steam 个人资料「游戏详情」设为公开，且该账号确实拥有游戏。');
+      var res = await fetch(url, { headers: { accept: 'application/json' } });
+      var data = null;
+      try { data = await res.json(); } catch (e) { data = null; }
+      if (!res.ok || !data || !data.ok) {
+        var code = data && data.error ? data.error : '';
+        throw new Error(STEAM_ERRORS[code] || ('同步失败（HTTP ' + res.status + '），请稍后再试。'));
       }
-      var r = importSteamGames(games, 'Steam 直连');
-      state.settings.steamId = steamId;
-      if ($('#inRemember').checked) state.settings.apiKey = key;
+      var games = Array.isArray(data.games) ? data.games : [];
+      if (!games.length) throw new Error(STEAM_ERRORS.no_visible_games);
+
+      var r = importSteamGames(games, 'Steam 同步');
+      if (data.steamId) state.settings.steamId = data.steamId;
+      state.settings.steamProfile = profile;
       saveState();
-      setStatus('导入完成：新增 ' + r.added + ' 款，更新 ' + r.updated + ' 款。', 'ok');
-      toast('Steam 数据导入完成：新增 ' + r.added + ' 款，更新 ' + r.updated + ' 款', 'ok');
+
+      var who = data.player && data.player.name ? '（' + data.player.name + '）' : '';
+      var total = data.count || games.length;
+      setStatus('同步完成' + who + '：共 ' + total + ' 款游戏，新增 ' + r.added + ' 款，更新 ' + r.updated + ' 款。', 'ok');
+      toast('Steam 数据同步完成：新增 ' + r.added + ' 款，更新 ' + r.updated + ' 款', 'ok');
       renderLibrary(); renderTopStats(); renderHero(); renderStatsView(); renderSteamPanel();
     } catch (e) {
       var msg = e && e.message ? e.message : String(e);
-      if (e instanceof TypeError || /failed to fetch|networkerror/i.test(msg)) {
-        setStatus('浏览器被 CORS 拦截（Steam 不对第三方域名开放跨域）。请改用「方式 B：本地脚本拉取」。', 'warn');
-        toast('Steam 跨域受限，请用本地脚本方式导入', 'warn');
+      if (e instanceof TypeError || /failed to fetch|networkerror|load failed/i.test(msg)) {
+        setStatus('网络不通，没能连上同步服务。请检查网络后重试，或改用下方「本地脚本拉取」。', 'warn');
+        toast('连不上同步服务，请稍后再试', 'warn');
       } else {
         setStatus(msg, 'err');
-        toast('导入失败：' + msg, 'err');
+        toast('同步失败：' + msg, 'err');
       }
     } finally {
       $('#btnConnectSteam').disabled = false;
@@ -818,7 +824,7 @@
   function exportData() {
     var payload = {
       app: 'gamelog', version: 1, exportedAt: new Date().toISOString(),
-      settings: { steamId: state.settings.steamId },
+      settings: { steamId: state.settings.steamId, steamProfile: state.settings.steamProfile },
       games: state.games,
       logs: state.logs
     };
@@ -1058,19 +1064,8 @@
 
     // Steam
     $('#btnConnectSteam').addEventListener('click', connectSteam);
-    $('#btnProbeCors').addEventListener('click', probeCors);
-    $('#inRemember').addEventListener('change', function (e) {
-      if (e.target.checked) {
-        state.settings.apiKey = $('#inApiKey').value.trim();
-        saveState();
-        toast('Key 已保存在本机浏览器', 'ok');
-      } else {
-        state.settings.apiKey = '';
-        saveState();
-      }
-    });
-    $('#inSteamId').addEventListener('change', function (e) {
-      state.settings.steamId = e.target.value.trim();
+    $('#inSteamProfile').addEventListener('change', function (e) {
+      state.settings.steamProfile = e.target.value.trim();
       saveState();
     });
 
@@ -1190,6 +1185,7 @@
     renderAll();
     bindImageFallbacks(document);
     seedFromLibrary();
+    if (PURGED_KEY) { PURGED_KEY = false; saveState(); }
   }
 
   /* 站内集成：脚本随 Astro 页面打包，站内页面切换（swup）后会重新执行，
